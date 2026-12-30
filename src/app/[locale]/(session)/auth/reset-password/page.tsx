@@ -97,6 +97,12 @@ export default function ResetPasswordPage() {
     }
   }
 
+  function handleChangeEmail(): void {
+    setStep('email');
+    setCode('');
+    setError(null);
+  }
+
   function getStepTitle(): string {
     if (step === 'done') return t('resetSuccess');
     if (step === 'code') return t('newPasswordTitle');
@@ -105,7 +111,7 @@ export default function ResetPasswordPage() {
 
   function getStepSubtitle(): string | null {
     if (step === 'done') return null;
-    if (step === 'code') return t('newPasswordSubtitle');
+    if (step === 'code') return t('newPasswordSubtitle', { email: email.trim() });
     return t('subtitle');
   }
 
@@ -117,7 +123,9 @@ export default function ResetPasswordPage() {
 
           {/* Header */}
           <h1 className="font-display text-2xl font-extrabold text-foreground text-center mb-2">{getStepTitle()}</h1>
-          {getStepSubtitle() && <p className="text-muted-foreground text-center text-sm mb-6">{getStepSubtitle()}</p>}
+          {getStepSubtitle() && (
+            <p className="text-muted-foreground text-center text-sm mb-6 break-words">{getStepSubtitle()}</p>
+          )}
 
           {/* Error */}
           <ErrorMessage error={error} />
@@ -206,6 +214,15 @@ export default function ResetPasswordPage() {
                 className="w-full min-h-11"
               >
                 {isSubmitting ? t('resetSubmitting') : t('resetSubmit')}
+              </Button>
+              <Button
+                type="button"
+                variant="ghost"
+                disabled={isSubmitting}
+                onClick={handleChangeEmail}
+                className="w-full min-h-11"
+              >
+                {t('changeEmail')}
               </Button>
             </form>
           )}

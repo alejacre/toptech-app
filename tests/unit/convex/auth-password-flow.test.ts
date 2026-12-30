@@ -80,6 +80,49 @@ describe('email and password while the tools are closed', () => {
   });
 });
 
+describe('asking for a code', () => {
+  // Ana's sign-up already spent one verification email of her hour.
+  it.each([
+    { flow: 'reset', sends: 3 },
+    { flow: 'email-verification', sends: 2 },
+  ])(
+    '$flow answers an unknown address like a known one, up to the limit, and emails nobody',
+    async ({ flow, sends }) => {
+      const t = makeConvexTest();
+      await signedUp(t);
+      codes = [];
+      const expected = [...Array<string>(sends).fill('no session'), 'AUTH_EMAIL_RATE_LIMITED'];
+      for (const outcome of expected) expect(await outcomeOf(password(t, { flow }))).toBe(outcome);
+      expect(codes).toHaveLength(sends);
+
+      const unknown = { flow, email: 'nobody@example.com' };
+      for (const outcome of ['no session', 'no session', 'no session', 'AUTH_EMAIL_RATE_LIMITED']) {
+        expect(await outcomeOf(password(t, unknown))).toBe(outcome);
+      }
+      expect(codes).toHaveLength(sends);
+    },
+  );
+
+  it.each([{ redirectTo: 'https://evil.example' }, { redirectTo: 1 }, { phone: 1 }])(
+    'does not tell an account apart by a value Convex Auth would refuse: %j',
+    async (odd) => {
+      const t = makeConvexTest();
+      await signedUp(t);
+      for (const email of [ANA, 'nobody@example.com']) {
+        expect(await outcomeOf(password(t, { flow: 'reset', email, ...odd }))).toBe('no session');
+      }
+    },
+  );
+
+  it('still refuses a code for an address without an account', async () => {
+    const t = makeConvexTest();
+    const reset = { code: '123456', newPassword: 'another-long-password', flow: 'reset-verification' };
+    expect(await outcomeOf(password(t, reset))).not.toBe(SIGNED_IN);
+    expect(await outcomeOf(password(t, reset))).not.toBe('no session');
+    expect(await outcomeOf(password(t, { code: '123456', flow: 'reset' }))).not.toBe('no session');
+  });
+});
+
 describe('email and password', () => {
   it('signs up with the emailed code, and signs in afterwards', async () => {
     const t = makeConvexTest();

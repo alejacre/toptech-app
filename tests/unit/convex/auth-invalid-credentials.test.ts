@@ -45,7 +45,12 @@ describe('password sign-in failures', () => {
   });
 
   it('does not touch the other flows', async () => {
-    const error = await rejection(authorize({ ...signIn, flow: 'reset' }, ctxAnswering('InvalidAccountId')));
+    const error = await rejection(
+      authorize(
+        { ...signIn, flow: 'reset-verification', newPassword: 'a-long-password' },
+        ctxAnswering('InvalidAccountId'),
+      ),
+    );
     expect(error).not.toBeInstanceOf(ConvexError);
     expect((error as Error).message).toBe('InvalidAccountId');
   });

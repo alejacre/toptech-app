@@ -62,6 +62,17 @@ describe('auth redirect flow', () => {
     });
   });
 
+  it('goes back from the reset code to fix a mistyped email', async () => {
+    const user = userEvent.setup();
+    render(<ResetPasswordPage />);
+    await user.type(screen.getByLabelText('emailLabel'), 'ana@gmial.com');
+    await user.click(screen.getByRole('button', { name: 'submit' }));
+    expect(await screen.findByLabelText('codeLabel')).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: 'changeEmail' }));
+    expect(screen.getByLabelText('emailLabel')).toHaveValue('ana@gmial.com');
+  });
+
   it('tells a buyer on the way to the Pro checkout that sign-up is step 1 before paying', () => {
     mocks.searchParams = new URLSearchParams({ redirect: '/pricing?plan=pro&checkout=1&promo=CYBER99' });
     render(<AuthForm mode="signup" />);

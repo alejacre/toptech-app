@@ -105,6 +105,12 @@ type AuthEmailCtx = {
   ) => Promise<boolean>;
 };
 
+/** Spends one unit of the inbox's hourly budget, or refuses. */
+async function spendAuthEmailBudget(ctx: AuthEmailCtx, kind: 'verify' | 'reset', email: string): Promise<void> {
+  const allowed = await ctx.runMutation(internal.authEmailThrottle.consume, { email, kind });
+  if (!allowed) throw new ConvexError(AUTH_EMAIL_RATE_LIMITED);
+}
+
 /**
  * Sends a verification or reset code, after spending one unit of the inbox's
  * hourly budget (`authEmailThrottle.consume`), so nobody can mail-bomb an
@@ -117,8 +123,7 @@ export async function sendAuthCodeEmail(
   code: string,
   url?: string,
 ): Promise<void> {
-  const allowed = await ctx.runMutation(internal.authEmailThrottle.consume, { email: to, kind });
-  if (!allowed) throw new ConvexError(AUTH_EMAIL_RATE_LIMITED);
+  await spendAuthEmailBudget(ctx, kind, to);
   const locale = authEmailLocaleFromUrl(url);
   const copy = AUTH_EMAIL_COPY[locale][kind];
   const result = await sendEmail({
@@ -183,6 +188,7 @@ export const passwordProvider = withInvalidCredentialsCode(
       },
     },
   }),
+  spendAuthEmailBudget,
 );
 
 /**
