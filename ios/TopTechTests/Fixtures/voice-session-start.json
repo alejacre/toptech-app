@@ -1,0 +1,6 @@
+{
+  "sessionId": "kv1session",
+  "sdp": "v=0\r\no=- 0 0 IN IP4 127.0.0.1",
+  "reservedSeconds": 900.0,
+  "plannedSeconds": 840.0
+}

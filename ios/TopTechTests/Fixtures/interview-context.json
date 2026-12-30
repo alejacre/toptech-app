@@ -1,0 +1,18 @@
+{
+  "applications": [
+    {
+      "id": "kd7job",
+      "company": "Amazon Web Services",
+      "role": "Solutions Architect",
+      "status": "interviewing",
+      "updatedAt": 1761700000000.0,
+      "hasDescription": true
+    }
+  ],
+  "defaultApplicationId": "kd7job",
+  "cvOptions": [
+    { "kind": "resume", "id": "kr1", "title": "CV 2026", "updatedAt": 1761600000000.0, "tailoredFor": "kd7job" },
+    { "kind": "roast", "id": "k57roast", "title": "Data Analyst", "updatedAt": 1761500000000.0 }
+  ],
+  "defaultCv": { "kind": "resume", "id": "kr1" }
+}

@@ -1,0 +1,3141 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`user MCP tool input schemas > match the published contract 1`] = `
+{
+  "accept_organization_invitation": {
+    "destructive": true,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "membershipId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "userConfirmed": {
+          "const": true,
+          "type": "boolean",
+        },
+      },
+      "required": [
+        "membershipId",
+        "userConfirmed",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "add_job_application": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "appliedAt": {
+          "description": "Date it was sent (YYYY-MM-DD or ISO); defaults to now once applied.",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+          "type": "string",
+        },
+        "channel": {
+          "description": "How it was sent: easy_apply, company_site, referral, headhunter or direct_contact.",
+          "enum": [
+            "easy_apply",
+            "company_site",
+            "referral",
+            "headhunter",
+            "direct_contact",
+          ],
+          "type": "string",
+        },
+        "closeReason": {
+          "description": "Why the application ended.",
+          "maxLength": 1000,
+          "type": "string",
+        },
+        "closedBy": {
+          "description": "Who ended it: me (the user said no) or company.",
+          "enum": [
+            "me",
+            "company",
+          ],
+          "type": "string",
+        },
+        "company": {
+          "maxLength": 200,
+          "minLength": 1,
+          "type": "string",
+        },
+        "contact": {
+          "description": "The recruiter or person the user talks to about this application. On update only the parts sent change; an empty string removes a part.",
+          "properties": {
+            "linkedinUrl": {
+              "maxLength": 2048,
+              "type": "string",
+            },
+            "name": {
+              "maxLength": 120,
+              "type": "string",
+            },
+            "role": {
+              "description": "Their role, e.g. "Tech Recruiter".",
+              "maxLength": 160,
+              "type": "string",
+            },
+          },
+          "type": "object",
+        },
+        "jobDescription": {
+          "maxLength": 10000,
+          "type": "string",
+        },
+        "lastInteractionAt": {
+          "description": "Last time the user and the company were in touch (YYYY-MM-DD or ISO).",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+          "type": "string",
+        },
+        "location": {
+          "maxLength": 200,
+          "type": "string",
+        },
+        "nextAction": {
+          "description": "The next thing to do, e.g. "Entregar la prueba técnica".",
+          "maxLength": 500,
+          "type": "string",
+        },
+        "nextActionDueAt": {
+          "description": "Deadline of nextAction (YYYY-MM-DD or ISO).",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+          "type": "string",
+        },
+        "notes": {
+          "maxLength": 5000,
+          "type": "string",
+        },
+        "referral": {
+          "description": "True if you applied (or will apply) through a referral.",
+          "type": "boolean",
+        },
+        "referredBy": {
+          "description": "Who referred the user (a person).",
+          "maxLength": 160,
+          "type": "string",
+        },
+        "role": {
+          "maxLength": 200,
+          "minLength": 1,
+          "type": "string",
+        },
+        "salaryMax": {
+          "minimum": 0,
+          "type": "number",
+        },
+        "salaryMin": {
+          "minimum": 0,
+          "type": "number",
+        },
+        "status": {
+          "default": "saved",
+          "enum": [
+            "saved",
+            "preparing",
+            "applied",
+            "interview",
+            "interviewing",
+            "offer",
+            "rejected",
+            "closed",
+          ],
+          "type": "string",
+        },
+        "url": {
+          "format": "uri",
+          "maxLength": 2000,
+          "type": "string",
+        },
+        "workMode": {
+          "enum": [
+            "remote",
+            "hybrid",
+            "onsite",
+          ],
+          "type": "string",
+        },
+      },
+      "required": [
+        "company",
+        "role",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "add_networking_contact": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "canRefer": {
+          "description": "True if this person can refer the user.",
+          "type": "boolean",
+        },
+        "company": {
+          "maxLength": 120,
+          "type": "string",
+        },
+        "lastInteractionAt": {
+          "description": "Last time the user and this person talked (YYYY-MM-DD or ISO).",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+          "type": "string",
+        },
+        "linkedinUrl": {
+          "maxLength": 2048,
+          "type": "string",
+        },
+        "name": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+        "notes": {
+          "maxLength": 2000,
+          "type": "string",
+        },
+        "role": {
+          "maxLength": 160,
+          "type": "string",
+        },
+      },
+      "required": [
+        "name",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "add_resume_item": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "experienceIndex": {
+          "description": "Required for list "bullets": the experience to add it to (0 = first in get_resume_document).",
+          "maximum": 29,
+          "minimum": 0,
+          "type": "integer",
+        },
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "list": {
+          "enum": [
+            "bullets",
+            "skills",
+            "languages",
+            "certifications",
+          ],
+          "type": "string",
+        },
+        "text": {
+          "description": "Up to 400 characters except for bullets.",
+          "maxLength": 600,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+        "list",
+        "text",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "add_resume_material": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "format": {
+          "default": "note",
+          "description": "Where the text came from.",
+          "enum": [
+            "pdf",
+            "docx",
+            "md",
+            "txt",
+            "note",
+          ],
+          "type": "string",
+        },
+        "text": {
+          "maxLength": 40000,
+          "minLength": 1,
+          "type": "string",
+        },
+        "title": {
+          "maxLength": 120,
+          "type": "string",
+        },
+      },
+      "required": [
+        "title",
+        "text",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "add_self_mapping_contact": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "company": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+        "contactTitle": {
+          "maxLength": 160,
+          "minLength": 1,
+          "type": "string",
+        },
+        "linkedinUrl": {
+          "format": "uri",
+          "maxLength": 2048,
+          "type": "string",
+        },
+        "name": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+        "roleTitle": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "name",
+        "roleTitle",
+        "company",
+        "contactTitle",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "answer_resume_questions": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "answers": {
+          "default": [],
+          "items": {
+            "properties": {
+              "answer": {
+                "maxLength": 300,
+                "minLength": 1,
+                "type": "string",
+              },
+              "question": {
+                "description": "The question exactly as it was asked.",
+                "maxLength": 200,
+                "minLength": 1,
+                "type": "string",
+              },
+            },
+            "required": [
+              "question",
+              "answer",
+            ],
+            "type": "object",
+          },
+          "maxItems": 3,
+          "type": "array",
+        },
+        "documentId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "jobApplicationId": {
+          "description": "For "tailor": the job to target (defaults to the document's).",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "kind": {
+          "default": "improve",
+          "description": ""tailor" steers toward a job application.",
+          "enum": [
+            "improve",
+            "tailor",
+          ],
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "questionsJobId": {
+          "description": "The questionsJobId returned by get_ai_job_result.",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "target": {
+          "description": "Field path, e.g. experiences.0.bullets.2 (see get_resume_document).",
+          "pattern": "^(summary|header\\.headline|experiences\\.\\d+\\.bullets(\\.\\d+)?|skills\\.\\d+|languages\\.\\d+|certifications\\.\\d+|customSections\\.\\d+\\.items(\\.\\d+)?)$",
+          "type": "string",
+        },
+      },
+      "required": [
+        "documentId",
+        "target",
+        "questionsJobId",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "ask_resume_questions": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "documentId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "target": {
+          "description": "Field path, e.g. experiences.0.bullets.2 (see get_resume_document).",
+          "pattern": "^(summary|header\\.headline|experiences\\.\\d+\\.bullets(\\.\\d+)?|skills\\.\\d+|languages\\.\\d+|certifications\\.\\d+|customSections\\.\\d+\\.items(\\.\\d+)?)$",
+          "type": "string",
+        },
+      },
+      "required": [
+        "documentId",
+        "target",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "assist_resume_field": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "documentId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "instruction": {
+          "description": "Optional steer, e.g. a roast quick win.",
+          "maxLength": 600,
+          "type": "string",
+        },
+        "jobApplicationId": {
+          "description": "For "tailor": the job to target (defaults to the document's).",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "kind": {
+          "default": "improve",
+          "description": ""tailor" steers toward a job application.",
+          "enum": [
+            "improve",
+            "tailor",
+          ],
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "target": {
+          "description": "Field path, e.g. experiences.0.bullets.2",
+          "pattern": "^(summary|header\\.headline|experiences\\.\\d+\\.bullets(\\.\\d+)?|skills\\.\\d+|languages\\.\\d+|certifications\\.\\d+|customSections\\.\\d+\\.items(\\.\\d+)?)$",
+          "type": "string",
+        },
+      },
+      "required": [
+        "documentId",
+        "target",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "create_resume_document": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "content": {
+          "additionalProperties": false,
+          "properties": {
+            "certifications": {
+              "items": {
+                "maxLength": 400,
+                "type": "string",
+              },
+              "maxItems": 30,
+              "type": "array",
+            },
+            "customSections": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "items": {
+                    "items": {
+                      "maxLength": 600,
+                      "type": "string",
+                    },
+                    "maxItems": 20,
+                    "type": "array",
+                  },
+                  "title": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                },
+                "required": [
+                  "title",
+                  "items",
+                ],
+                "type": "object",
+              },
+              "maxItems": 8,
+              "type": "array",
+            },
+            "education": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "degree": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "endDate": {
+                    "maxLength": 40,
+                    "type": "string",
+                  },
+                  "field": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "school": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "startDate": {
+                    "maxLength": 40,
+                    "type": "string",
+                  },
+                },
+                "required": [
+                  "school",
+                  "degree",
+                ],
+                "type": "object",
+              },
+              "maxItems": 15,
+              "type": "array",
+            },
+            "experiences": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "bullets": {
+                    "items": {
+                      "maxLength": 600,
+                      "type": "string",
+                    },
+                    "maxItems": 15,
+                    "type": "array",
+                  },
+                  "company": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "endDate": {
+                    "maxLength": 40,
+                    "type": "string",
+                  },
+                  "location": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "role": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "startDate": {
+                    "maxLength": 40,
+                    "type": "string",
+                  },
+                },
+                "required": [
+                  "company",
+                  "role",
+                  "bullets",
+                ],
+                "type": "object",
+              },
+              "maxItems": 30,
+              "type": "array",
+            },
+            "header": {
+              "additionalProperties": false,
+              "properties": {
+                "email": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "headline": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "linkedin": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "location": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "name": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "phone": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "website": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+              },
+              "type": "object",
+            },
+            "languages": {
+              "items": {
+                "maxLength": 400,
+                "type": "string",
+              },
+              "maxItems": 15,
+              "type": "array",
+            },
+            "skills": {
+              "items": {
+                "maxLength": 400,
+                "type": "string",
+              },
+              "maxItems": 60,
+              "type": "array",
+            },
+            "summary": {
+              "maxLength": 2000,
+              "type": "string",
+            },
+          },
+          "type": "object",
+        },
+        "jobApplicationId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "sourceRoastId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "title": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "title",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "decide_daily_offer": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "decision": {
+          "enum": [
+            "approve",
+            "discard",
+          ],
+          "type": "string",
+        },
+        "id": {
+          "minLength": 1,
+          "type": "string",
+        },
+        "note": {
+          "maxLength": 500,
+          "type": "string",
+        },
+        "reason": {
+          "enum": [
+            "role",
+            "seniority",
+            "location",
+            "company",
+            "other",
+          ],
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+        "decision",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "delete_job_application": {
+    "destructive": true,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "description": "The job application id (from list_my_job_applications).",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "delete_resume_document": {
+    "destructive": true,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "delete_resume_material": {
+    "destructive": true,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "dismiss_next_action": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "key": {
+          "description": "nextAction.key from get_my_job_search_home.",
+          "maxLength": 110,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "key",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "duplicate_resume_document": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "jobApplicationId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "title": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "export_my_data": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "export_resume_document": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "format": {
+          "default": "pdf",
+          "enum": [
+            "pdf",
+            "docx",
+          ],
+          "type": "string",
+        },
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "extract_job_posting": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "text": {
+          "description": "The posting text, when there is no public link.",
+          "maxLength": 48000,
+          "type": "string",
+        },
+        "url": {
+          "description": "Public https link to the posting.",
+          "format": "uri",
+          "maxLength": 2000,
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "extract_resume_document": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "cvText": {
+          "description": "Full CV text. Provide this or roastId.",
+          "maxLength": 50000,
+          "minLength": 1,
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "roastId": {
+          "description": "One of your CV roast ids; its text is read server-side.",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "title": {
+          "maxLength": 120,
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "generate_onboarding_profile": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "aspirations": {
+          "properties": {
+            "targetRole": {
+              "description": "The role they want next, or "same" to keep the current one.",
+              "maxLength": 100,
+              "minLength": 1,
+              "type": "string",
+            },
+            "targetSeniority": {
+              "enum": [
+                "senior",
+                "staff",
+                "manager",
+                "director_plus",
+              ],
+              "type": "string",
+            },
+            "trackPreference": {
+              "enum": [
+                "ic",
+                "manager",
+                "mixed",
+                "unsure",
+              ],
+              "type": "string",
+            },
+          },
+          "type": "object",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "mode": {
+          "enum": [
+            "quick",
+            "interview",
+          ],
+          "type": "string",
+        },
+        "responses": {
+          "items": {
+            "properties": {
+              "question": {
+                "maxLength": 500,
+                "minLength": 1,
+                "type": "string",
+              },
+              "response": {
+                "maxLength": 5000,
+                "minLength": 1,
+                "type": "string",
+              },
+              "responseMethod": {
+                "default": "text",
+                "enum": [
+                  "voice",
+                  "text",
+                ],
+                "type": "string",
+              },
+            },
+            "required": [
+              "question",
+              "response",
+            ],
+            "type": "object",
+          },
+          "maxItems": 10,
+          "minItems": 2,
+          "type": "array",
+        },
+      },
+      "required": [
+        "mode",
+        "responses",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "get_account_links": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_ai_job_result": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "jobId": {
+          "description": "The aiJobs id returned by a long-running run_* tool.",
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "jobId",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "get_application_workspace": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "description": "The job application id (from list_my_job_applications).",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_cover_letter": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_cv_roast": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_job_fit_gaps": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "documentId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "jobApplicationId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_job_search_ai_result": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "jobId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "jobId",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "get_linkedin_review": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_mock_interview": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_my_entitlements": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_my_job_search_home": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_my_milestones": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_my_organization_sharing": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "includeHistory": {
+          "default": false,
+          "type": "boolean",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_my_pending_today": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_my_profile": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_my_self_mapping": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_resume_document": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "get_salary_analysis": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "grant_organization_progress_sharing": {
+    "destructive": true,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "organizationId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "scopes": {
+          "items": {
+            "enum": [
+              "journey_progress",
+              "tool_activity",
+              "application_progress",
+              "milestone_progress",
+            ],
+            "type": "string",
+          },
+          "maxItems": 4,
+          "minItems": 1,
+          "type": "array",
+        },
+        "userConfirmed": {
+          "const": true,
+          "type": "boolean",
+        },
+      },
+      "required": [
+        "organizationId",
+        "scopes",
+        "userConfirmed",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "import_legacy_resume": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "generatedResumeId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "title": {
+          "maxLength": 120,
+          "type": "string",
+        },
+      },
+      "required": [
+        "generatedResumeId",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "link_result_to_job_application": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "feature": {
+          "enum": [
+            "cvRoast",
+            "salary",
+            "coverLetter",
+            "mockInterview",
+          ],
+          "type": "string",
+        },
+        "jobApplicationId": {
+          "description": "One of your tracked applications (list_my_job_applications).",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "resultId": {
+          "description": "The result id (list_my_cv_roasts, list_my_salary_analyses, …).",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "feature",
+        "resultId",
+        "jobApplicationId",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "list_daily_offers": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_badges": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_cover_letters": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_cv_roasts": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_job_applications": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_legacy_resumes": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_linkedin_reviews": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_mock_interviews": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_networking_contacts": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_organization_invitations": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_resume_documents": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_resume_materials": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_my_salary_analyses": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_resources": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "list_target_roles": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": true,
+  },
+  "log_weekly_goal": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "delta": {
+          "anyOf": [
+            {
+              "const": 1,
+              "type": "number",
+            },
+            {
+              "const": -1,
+              "type": "number",
+            },
+          ],
+          "default": 1,
+        },
+        "type": {
+          "enum": [
+            "networking",
+          ],
+          "type": "string",
+        },
+      },
+      "required": [
+        "type",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "mark_job_application_followed_up": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "description": "The job application id (from list_my_job_applications).",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "record_weekly_plan_progress": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {},
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "refine_self_mapping": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "discarded": {
+          "items": {
+            "properties": {
+              "reason": {
+                "maxLength": 300,
+                "minLength": 1,
+                "type": "string",
+              },
+              "title": {
+                "maxLength": 120,
+                "minLength": 1,
+                "type": "string",
+              },
+            },
+            "required": [
+              "title",
+              "reason",
+            ],
+            "type": "object",
+          },
+          "maxItems": 10,
+          "minItems": 1,
+          "type": "array",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+      },
+      "required": [
+        "discarded",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "remove_target_role": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "revoke_organization_progress_sharing": {
+    "destructive": true,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "allOrganizations": {
+          "type": "boolean",
+        },
+        "organizationId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "userConfirmed": {
+          "const": true,
+          "type": "boolean",
+        },
+      },
+      "required": [
+        "userConfirmed",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "run_cover_letter": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "company": {
+          "maxLength": 200,
+          "minLength": 1,
+          "type": "string",
+        },
+        "cvContent": {
+          "maxLength": 30000,
+          "type": "string",
+        },
+        "jobApplicationId": {
+          "description": "Optional: one of your tracked job applications (list_my_job_applications). The result is attached to it, as in the app.",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "jobDescription": {
+          "maxLength": 10000,
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "role": {
+          "maxLength": 200,
+          "minLength": 1,
+          "type": "string",
+        },
+        "tone": {
+          "default": "professional",
+          "enum": [
+            "professional",
+            "enthusiastic",
+            "concise",
+            "creative",
+          ],
+          "type": "string",
+        },
+      },
+      "required": [
+        "company",
+        "role",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "run_cv_roast": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "brutalityLevel": {
+          "default": "brutal",
+          "enum": [
+            "gentle",
+            "honest",
+            "brutal",
+            "savage",
+          ],
+          "type": "string",
+        },
+        "company": {
+          "maxLength": 200,
+          "type": "string",
+        },
+        "cvContent": {
+          "description": "Full CV text.",
+          "maxLength": 50000,
+          "minLength": 1,
+          "type": "string",
+        },
+        "jobApplicationId": {
+          "description": "Optional: one of your tracked job applications (list_my_job_applications). The result is attached to it, as in the app.",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "jobDescription": {
+          "maxLength": 10000,
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "targetRole": {
+          "maxLength": 200,
+          "type": "string",
+        },
+      },
+      "required": [
+        "cvContent",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "run_job_fit": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "candidateProfile": {
+          "description": "Candidate CV text, for a new application only (ignored with jobApplicationId). Optional when the user has a CV saved in TOPTECH (Mi CV or a CV Roast).",
+          "maxLength": 30000,
+          "minLength": 50,
+          "type": "string",
+        },
+        "company": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+        "jobApplicationId": {
+          "description": "One of your tracked applications (list_my_job_applications); scored with its own posting.",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "jobDescription": {
+          "maxLength": 10000,
+          "minLength": 1,
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "role": {
+          "maxLength": 160,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "run_linkedin_review": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "profileText": {
+          "description": "Full LinkedIn profile text (About, Experience, etc.)",
+          "maxLength": 50000,
+          "minLength": 50,
+          "type": "string",
+        },
+        "targetRole": {
+          "maxLength": 200,
+          "type": "string",
+        },
+      },
+      "required": [
+        "profileText",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "run_mock_interview": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "jobApplicationId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "run_resume_builder": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+          ],
+          "type": "string",
+        },
+        "roastId": {
+          "description": "The final roast id returned by get_ai_job_result (or list_my_cv_roasts).",
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "roastId",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "run_salary_analysis": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "companyOrSector": {
+          "maxLength": 200,
+          "type": "string",
+        },
+        "countryCode": {
+          "default": "ES",
+          "description": "ISO country code for the salary market. Independent from response language.",
+          "enum": [
+            "ES",
+            "US",
+            "GB",
+            "FR",
+            "IT",
+            "DE",
+            "IE",
+            "CH",
+            "CA",
+            "MX",
+            "BR",
+          ],
+          "type": "string",
+        },
+        "currencyCode": {
+          "description": "Currency used for every monetary value.",
+          "enum": [
+            "EUR",
+            "USD",
+            "GBP",
+            "CHF",
+            "CAD",
+            "MXN",
+            "BRL",
+          ],
+          "type": "string",
+        },
+        "currentSalary": {
+          "description": "Current fixed base pay, excluding bonus and equity, in the selected currency and pay period.",
+          "maximum": 1000000000,
+          "minimum": 0,
+          "type": "number",
+        },
+        "jobApplicationId": {
+          "description": "Optional: one of your tracked job applications (list_my_job_applications). The result is attached to it, as in the app.",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "jobDescription": {
+          "maxLength": 10000,
+          "type": "string",
+        },
+        "level": {
+          "default": "senior",
+          "enum": [
+            "junior",
+            "mid",
+            "senior",
+            "staff",
+            "manager",
+            "principal",
+            "director",
+          ],
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "location": {
+          "description": "Optional city or region used only to refine the selected salary market.",
+          "maxLength": 100,
+          "type": "string",
+        },
+        "payPeriod": {
+          "default": "annual",
+          "description": "Unit for currentSalary and every returned range.",
+          "enum": [
+            "annual",
+            "monthly",
+            "hourly",
+          ],
+          "type": "string",
+        },
+        "role": {
+          "maxLength": 200,
+          "minLength": 1,
+          "type": "string",
+        },
+        "workMode": {
+          "default": "hybrid",
+          "enum": [
+            "remote",
+            "hybrid",
+            "onsite",
+          ],
+          "type": "string",
+        },
+        "yearsExperience": {
+          "maximum": 50,
+          "minimum": 0,
+          "type": "number",
+        },
+      },
+      "required": [
+        "role",
+        "yearsExperience",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "run_self_mapping": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "avoid": {
+          "default": "",
+          "maxLength": 500,
+          "type": "string",
+        },
+        "currencyCode": {
+          "default": "EUR",
+          "enum": [
+            "EUR",
+            "USD",
+            "GBP",
+            "CHF",
+            "CAD",
+            "MXN",
+            "BRL",
+          ],
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+        "location": {
+          "maxLength": 120,
+          "type": "string",
+        },
+        "targetSalary": {
+          "maximum": 10000000,
+          "minimum": 0,
+          "type": "integer",
+        },
+        "wants": {
+          "default": "",
+          "maxLength": 500,
+          "type": "string",
+        },
+        "workMode": {
+          "default": "any",
+          "enum": [
+            "remote",
+            "hybrid",
+            "onsite",
+            "any",
+          ],
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "save_target_role": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "title": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "title",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "set_interview_dates": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "dates": {
+          "description": "Every interview date (ISO), replacing the list; [] clears them.",
+          "items": {
+            "description": "A date (YYYY-MM-DD) or an ISO date-time with offset (2026-10-28T18:00:00+02:00).",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+            "type": "string",
+          },
+          "maxItems": 10,
+          "type": "array",
+        },
+        "id": {
+          "description": "The job application id (from list_my_job_applications).",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+        "dates",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "set_job_search_reminders": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "on": {
+          "type": "boolean",
+        },
+      },
+      "required": [
+        "on",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "set_resume_document_field": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "source": {
+          "default": "user",
+          "enum": [
+            "ai",
+            "user",
+          ],
+          "type": "string",
+        },
+        "target": {
+          "pattern": "^(summary|header\\.headline|experiences\\.\\d+\\.bullets(\\.\\d+)?|skills\\.\\d+|languages\\.\\d+|certifications\\.\\d+|customSections\\.\\d+\\.items(\\.\\d+)?)$",
+          "type": "string",
+        },
+        "text": {
+          "maxLength": 9000,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+        "target",
+        "text",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "set_weekly_goals": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "goals": {
+          "items": {
+            "properties": {
+              "target": {
+                "maximum": 20,
+                "minimum": 1,
+                "type": "integer",
+              },
+              "type": {
+                "enum": [
+                  "applications",
+                  "targetedApplications",
+                  "interviewPrep",
+                  "networking",
+                  "saveOffers",
+                  "cvReview",
+                ],
+                "type": "string",
+              },
+            },
+            "required": [
+              "type",
+              "target",
+            ],
+            "type": "object",
+          },
+          "maxItems": 5,
+          "minItems": 1,
+          "type": "array",
+        },
+        "reset": {
+          "const": true,
+          "description": "true: drop the custom goals and use the defaults.",
+          "type": "boolean",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "start_onboarding_interview": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "initialResponse": {
+          "maxLength": 5000,
+          "minLength": 30,
+          "type": "string",
+        },
+        "locale": {
+          "default": "es",
+          "enum": [
+            "es",
+            "en",
+            "fr",
+            "it",
+          ],
+          "type": "string",
+        },
+      },
+      "required": [
+        "initialResponse",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "submit_feedback": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "email": {
+          "format": "email",
+          "maxLength": 254,
+          "pattern": "^(?:[A-Za-z0-9_'+\\-]+\\.)*[A-Za-z0-9_'+\\-]*[A-Za-z0-9_+-]@(?:[A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$",
+          "type": "string",
+        },
+        "feature": {
+          "enum": [
+            "cvRoast",
+            "salaryRadar",
+            "brandBoost",
+            "resumeBuilder",
+            "general",
+          ],
+          "type": "string",
+        },
+        "message": {
+          "maxLength": 2000,
+          "minLength": 10,
+          "type": "string",
+        },
+      },
+      "required": [
+        "message",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "update_job_application": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "appliedAt": {
+          "anyOf": [
+            {
+              "description": "A date (YYYY-MM-DD) or an ISO date-time with offset (2026-10-28T18:00:00+02:00).",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+          "description": "Date it was sent (YYYY-MM-DD or ISO).",
+        },
+        "channel": {
+          "anyOf": [
+            {
+              "description": "How it was sent: easy_apply, company_site, referral, headhunter or direct_contact.",
+              "enum": [
+                "easy_apply",
+                "company_site",
+                "referral",
+                "headhunter",
+                "direct_contact",
+              ],
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "closeReason": {
+          "anyOf": [
+            {
+              "description": "Why the application ended.",
+              "maxLength": 1000,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "closedBy": {
+          "anyOf": [
+            {
+              "description": "Who ended it: me (the user said no) or company.",
+              "enum": [
+                "me",
+                "company",
+              ],
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "company": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+        "contact": {
+          "anyOf": [
+            {
+              "description": "The recruiter or person the user talks to about this application. On update only the parts sent change; an empty string removes a part.",
+              "properties": {
+                "linkedinUrl": {
+                  "maxLength": 2048,
+                  "type": "string",
+                },
+                "name": {
+                  "maxLength": 120,
+                  "type": "string",
+                },
+                "role": {
+                  "description": "Their role, e.g. "Tech Recruiter".",
+                  "maxLength": 160,
+                  "type": "string",
+                },
+              },
+              "type": "object",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "followedUpAt": {
+          "anyOf": [
+            {
+              "description": "A date (YYYY-MM-DD) or an ISO date-time with offset (2026-10-28T18:00:00+02:00).",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+          "description": "Date the user last followed up with the company.",
+        },
+        "id": {
+          "description": "The job application id (from list_my_job_applications).",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "interviewDates": {
+          "anyOf": [
+            {
+              "items": {
+                "description": "A date (YYYY-MM-DD) or an ISO date-time with offset (2026-10-28T18:00:00+02:00).",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+                "type": "string",
+              },
+              "maxItems": 10,
+              "type": "array",
+            },
+            {
+              "type": "null",
+            },
+          ],
+          "description": "Every interview date (ISO), replacing the list.",
+        },
+        "jobDescription": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "lastInteractionAt": {
+          "anyOf": [
+            {
+              "description": "Last time the user and the company were in touch (YYYY-MM-DD or ISO).",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "location": {
+          "anyOf": [
+            {
+              "maxLength": 240,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "nextAction": {
+          "anyOf": [
+            {
+              "description": "The next thing to do, e.g. "Entregar la prueba técnica".",
+              "maxLength": 500,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "nextActionDueAt": {
+          "anyOf": [
+            {
+              "description": "Deadline of nextAction (YYYY-MM-DD or ISO).",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+          "description": "Replaces the notes (read them first to append).",
+        },
+        "offerOutcome": {
+          "anyOf": [
+            {
+              "enum": [
+                "pending",
+                "accepted",
+                "declined",
+              ],
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "referral": {
+          "type": [
+            "boolean",
+            "null",
+          ],
+        },
+        "referredBy": {
+          "anyOf": [
+            {
+              "description": "Who referred the user (a person).",
+              "maxLength": 160,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "referredByContactId": {
+          "anyOf": [
+            {
+              "maxLength": 64,
+              "minLength": 1,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+          "description": "Link a networking contact (from list_my_networking_contacts) as the referrer; null unlinks.",
+        },
+        "role": {
+          "maxLength": 160,
+          "minLength": 1,
+          "type": "string",
+        },
+        "salaryMax": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "salaryMin": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "status": {
+          "enum": [
+            "saved",
+            "preparing",
+            "applied",
+            "interview",
+            "interviewing",
+            "offer",
+            "rejected",
+            "closed",
+          ],
+          "type": "string",
+        },
+        "url": {
+          "anyOf": [
+            {
+              "maxLength": 2048,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "workMode": {
+          "anyOf": [
+            {
+              "enum": [
+                "remote",
+                "hybrid",
+                "onsite",
+              ],
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "update_job_application_status": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "description": "The job application id (from add_job_application / list_my_job_applications).",
+          "minLength": 1,
+          "type": "string",
+        },
+        "referral": {
+          "description": "Set true/false to record whether this application used a referral.",
+          "type": "boolean",
+        },
+        "status": {
+          "enum": [
+            "saved",
+            "preparing",
+            "applied",
+            "interview",
+            "interviewing",
+            "offer",
+            "rejected",
+            "closed",
+          ],
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+        "status",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "update_my_account": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "currentSalary": {
+          "description": "Gross annual salary.",
+          "maximum": 1000000000,
+          "minimum": 0,
+          "type": "number",
+        },
+        "name": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+        "phone": {
+          "maxLength": 40,
+          "type": "string",
+        },
+      },
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "update_my_milestone": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "type": "string",
+        },
+        "status": {
+          "enum": [
+            "in_progress",
+            "completed",
+          ],
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+        "status",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "update_my_profile_field": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "field": {
+          "enum": [
+            "summary",
+            "structuredProfile.sector",
+            "structuredProfile.seniorityLevel",
+            "structuredProfile.yearsOfExperience",
+            "structuredProfile.primaryObjective",
+            "structuredProfile.painPoints",
+            "structuredProfile.jobSearchStatus",
+            "structuredProfile.keySkills",
+            "structuredProfile.targetRole",
+            "structuredProfile.aspirations.trackPreference",
+            "structuredProfile.aspirations.targetRole",
+            "structuredProfile.aspirations.targetSeniority",
+          ],
+          "type": "string",
+        },
+        "value": {
+          "anyOf": [
+            {
+              "maxLength": 2000,
+              "minLength": 1,
+              "type": "string",
+            },
+            {
+              "maximum": 60,
+              "minimum": 0,
+              "type": "integer",
+            },
+            {
+              "items": {
+                "maxLength": 100,
+                "minLength": 1,
+                "type": "string",
+              },
+              "maxItems": 30,
+              "type": "array",
+            },
+          ],
+        },
+      },
+      "required": [
+        "field",
+        "value",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "update_networking_contact": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "canRefer": {
+          "anyOf": [
+            {
+              "description": "True if this person can refer the user.",
+              "type": "boolean",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "company": {
+          "anyOf": [
+            {
+              "maxLength": 120,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "id": {
+          "description": "The contact id (from list_my_networking_contacts).",
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "lastInteractionAt": {
+          "anyOf": [
+            {
+              "description": "Last time the user and this person talked (YYYY-MM-DD or ISO).",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}(?::\\d{2}(?:\\.\\d+)?)?(?:Z|[+-]\\d{2}:\\d{2}))?$",
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "linkedinUrl": {
+          "anyOf": [
+            {
+              "maxLength": 2048,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "name": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "maxLength": 2000,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+        "role": {
+          "anyOf": [
+            {
+              "maxLength": 160,
+              "type": "string",
+            },
+            {
+              "type": "null",
+            },
+          ],
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "update_resume_document": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "patch": {
+          "additionalProperties": false,
+          "default": {},
+          "properties": {
+            "certifications": {
+              "items": {
+                "maxLength": 400,
+                "type": "string",
+              },
+              "maxItems": 30,
+              "type": "array",
+            },
+            "customSections": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "items": {
+                    "items": {
+                      "maxLength": 600,
+                      "type": "string",
+                    },
+                    "maxItems": 20,
+                    "type": "array",
+                  },
+                  "title": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                },
+                "required": [
+                  "title",
+                  "items",
+                ],
+                "type": "object",
+              },
+              "maxItems": 8,
+              "type": "array",
+            },
+            "education": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "degree": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "endDate": {
+                    "maxLength": 40,
+                    "type": "string",
+                  },
+                  "field": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "school": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "startDate": {
+                    "maxLength": 40,
+                    "type": "string",
+                  },
+                },
+                "required": [
+                  "school",
+                  "degree",
+                ],
+                "type": "object",
+              },
+              "maxItems": 15,
+              "type": "array",
+            },
+            "experiences": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "bullets": {
+                    "items": {
+                      "maxLength": 600,
+                      "type": "string",
+                    },
+                    "maxItems": 15,
+                    "type": "array",
+                  },
+                  "company": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "endDate": {
+                    "maxLength": 40,
+                    "type": "string",
+                  },
+                  "location": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "role": {
+                    "maxLength": 200,
+                    "type": "string",
+                  },
+                  "startDate": {
+                    "maxLength": 40,
+                    "type": "string",
+                  },
+                },
+                "required": [
+                  "company",
+                  "role",
+                  "bullets",
+                ],
+                "type": "object",
+              },
+              "maxItems": 30,
+              "type": "array",
+            },
+            "header": {
+              "additionalProperties": false,
+              "properties": {
+                "email": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "headline": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "linkedin": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "location": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "name": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "phone": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+                "website": {
+                  "maxLength": 200,
+                  "type": "string",
+                },
+              },
+              "type": "object",
+            },
+            "languages": {
+              "items": {
+                "maxLength": 400,
+                "type": "string",
+              },
+              "maxItems": 15,
+              "type": "array",
+            },
+            "skills": {
+              "items": {
+                "maxLength": 400,
+                "type": "string",
+              },
+              "maxItems": 60,
+              "type": "array",
+            },
+            "summary": {
+              "maxLength": 2000,
+              "type": "string",
+            },
+          },
+          "type": "object",
+        },
+        "title": {
+          "maxLength": 120,
+          "minLength": 1,
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+  "update_resume_document_settings": {
+    "destructive": false,
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "careerLevel": {
+          "enum": [
+            "student",
+            "experienced",
+            "switcher",
+          ],
+          "type": "string",
+        },
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string",
+        },
+        "targetRole": {
+          "maxLength": 120,
+          "type": "string",
+        },
+        "template": {
+          "enum": [
+            "classic",
+            "modern",
+          ],
+          "type": "string",
+        },
+      },
+      "required": [
+        "id",
+      ],
+      "type": "object",
+    },
+    "readOnly": false,
+  },
+}
+`;

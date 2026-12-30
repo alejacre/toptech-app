@@ -1,0 +1,15 @@
+#include "Shared.xcconfig"
+
+// Debug talks to the shared Convex dev deployment (dev:cool-otter-456, public URL
+// from app/.env.local) and to the local Next.js dev server of the web app, which the
+// simulator reaches on the Mac's localhost (port 3141).
+// To use a Vercel preview instead, override TOPTECH_WEB_BASE_URL in Local.xcconfig.
+TOPTECH_CONVEX_URL = https:/$()/cool-otter-456.convex.cloud
+TOPTECH_WEB_BASE_URL = http:/$()/localhost:3141
+TOPTECH_LINKEDIN_AUTH = YES
+// Sign in with Apple: needs APPLE_SIGN_IN_ENABLED=true on dev Convex.
+TOPTECH_APPLE_SIGN_IN = YES
+TOPTECH_ENVIRONMENT = development
+
+// Optional per-developer overrides, gitignored.
+#include? "Local.xcconfig"

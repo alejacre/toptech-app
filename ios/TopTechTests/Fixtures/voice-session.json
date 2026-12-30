@@ -1,0 +1,38 @@
+{
+  "_id": "kv1session",
+  "status": "ended",
+  "company": "general",
+  "companyName": "Glovo",
+  "role": "Product Engineer",
+  "seniority": "senior",
+  "interviewType": "behavioral",
+  "durationMinutes": 15.0,
+  "language": "es",
+  "transcript": [
+    {
+      "speaker": "interviewer",
+      "text": "Cuéntame de ti"
+    },
+    {
+      "speaker": "candidate",
+      "text": "Soy ingeniera…",
+      "typed": true
+    }
+  ],
+  "usedSeconds": 812.0,
+  "endReason": "user",
+  "analysisJobId": "kd7job2",
+  "cvSource": {
+    "kind": "roast",
+    "id": "k57roast1"
+  },
+  "liveFeedback": true,
+  "coachTips": [
+    {
+      "turnIndex": 1.0,
+      "question": "Cuéntame de ti",
+      "text": "Cierra con el impacto."
+    }
+  ],
+  "coachTipsUsed": 1.0
+}

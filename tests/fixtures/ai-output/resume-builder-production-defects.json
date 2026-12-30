@@ -1,0 +1,37 @@
+{
+  "feature": "resumeBuilder",
+  "name": "resume builder: defects observed in production acceptance (2026-08-24)",
+  "referenceDate": "2026-08-24",
+  "allowedPlaceholders": [],
+  "expect": "violations",
+  "expectedViolations": [
+    "control-text",
+    "edit-claim",
+    "editorial-directive",
+    "future-date",
+    "intent-join",
+    "internal-process",
+    "pending-certification"
+  ],
+  "output": {
+    "sections": [
+      {
+        "sectionName": "Experiencia",
+        "originalText": "Ingeniera de software en Empresa S.L.",
+        "improvedText": "Ingeniera de software en Empresa S.L. desde marzo de 2027 y busco un puesto freelance remoto",
+        "tips": [
+          "Se eliminó la fecha futura del MBA.",
+          "Confirma con el usuario la certificación pendiente antes de publicar.",
+          "Planifica la graduación del MBA en 2029."
+        ]
+      },
+      {
+        "sectionName": "Formación",
+        "originalText": "MBA en curso",
+        "improvedText": "MBA con certificación pendiente de Scrum Master",
+        "tips": ["Sustituye este ejemplo por tus datos reales."]
+      }
+    ],
+    "atsKeywords": ["gestión", "software"]
+  }
+}

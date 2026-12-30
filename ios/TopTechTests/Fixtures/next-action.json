@@ -1,0 +1,8 @@
+{
+  "key": "interviewPrep:k57job1",
+  "kind": "interviewPrep",
+  "href": "/mock-interview?jobId=k57job1",
+  "job": { "id": "k57job1", "company": "Cabify", "role": "Senior Frontend Engineer" },
+  "params": { "date": 1761900000000.0, "days": 3.0 },
+  "minutes": 15.0
+}

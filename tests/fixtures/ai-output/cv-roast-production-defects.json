@@ -1,0 +1,43 @@
+{
+  "feature": "cvRoast",
+  "name": "cv roast: defects observed in production acceptance (2026-08-24)",
+  "referenceDate": "2026-08-24",
+  "expect": "violations",
+  "expectedViolations": ["control-text", "editorial-directive", "future-date", "internal-process", "placeholder-token"],
+  "output": {
+    "atsScore": { "score": 40, "keywordsFound": ["python"], "keywordsMissing": ["docker"], "formatIssues": [] },
+    "overallScore": 45,
+    "percentile": "needs_rework",
+    "sixSecondVerdict": "Un CV con contradicciones que frenan al recruiter.",
+    "sections": [
+      {
+        "name": "Resumen",
+        "score": 40,
+        "verdict": "El resumen mezcla objetivos incompatibles.",
+        "rewrite": "Ingeniera de datos con [X] años de experiencia. Sustituye este ejemplo por tus datos reales."
+      },
+      {
+        "name": "Experiencia",
+        "score": 50,
+        "verdict": "La cronología no se sostiene.",
+        "rewrite": "Confirmar: lideré la migración a la nube prevista para febrero de 2027."
+      }
+    ],
+    "hardTruths": ["Debes confirmar la cronología con el usuario antes de enviar el CV."],
+    "quickWins": [
+      {
+        "action": "Ajusta la cronología del último puesto.",
+        "after": "Responsable del equipo de datos desde febrero de 2027.",
+        "impact": "critical",
+        "title": "Cronología del puesto"
+      }
+    ],
+    "recruiterPerspective": "El recruiter percibe un perfil con potencial pero sin fiabilidad documental.",
+    "methodologyScores": {
+      "atsCompatibility": 12,
+      "firstImpression": 10,
+      "contentAchievements": 15,
+      "professionalism": 8
+    }
+  }
+}

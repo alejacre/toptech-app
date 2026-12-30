@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sin conexión — TŌPTĒCH</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          Aspekta,
+          system-ui,
+          -apple-system,
+          sans-serif;
+        background: #fbfaf8;
+        color: #2b2d31;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 2rem;
+        text-align: center;
+      }
+      .container {
+        max-width: 400px;
+      }
+      .icon {
+        font-size: 4rem;
+        margin-bottom: 1rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+        font-weight: 800;
+        margin-bottom: 0.5rem;
+      }
+      p {
+        color: #5d6068;
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+      }
+      button {
+        background: #5abbbd;
+        color: #2b2d31;
+        font-family: inherit;
+        font-weight: 700;
+        border: none;
+        padding: 0.75rem 1.5rem;
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #4fa9ab;
+      }
+      button:focus-visible {
+        outline: 2px solid #2b2d31;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="icon">📡</div>
+      <h1>Sin conexión</h1>
+      <p>Parece que no tienes conexión a internet. Reconecta para seguir usando TŌPTĒCH.</p>
+      <button onclick="window.location.reload()">Reintentar</button>
+    </div>
+  </body>
+</html>

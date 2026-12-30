@@ -1,0 +1,56 @@
+{
+  "id": "/",
+  "name": "TŌPTĒCH - Impulsa tu carrera tech",
+  "short_name": "TŌPTĒCH",
+  "description": "Análisis de CV, entrevistas simuladas, marca personal y salarios con IA para profesionales tech.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf8",
+  "theme_color": "#fbfaf8",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "CV Roast",
+      "short_name": "CV Roast",
+      "description": "Analiza tu CV",
+      "url": "/cv-roast",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Mock Interview",
+      "short_name": "Entrevista",
+      "description": "Practica una entrevista",
+      "url": "/mock-interview",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Salary Radar",
+      "short_name": "Salarios",
+      "description": "Consulta tu banda salarial",
+      "url": "/salary",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

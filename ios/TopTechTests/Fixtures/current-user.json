@@ -1,0 +1,9 @@
+{
+  "_id": "k17abc123users",
+  "_creationTime": 1757000000000.5,
+  "email": "ana@example.com",
+  "name": "Ana García",
+  "isAdmin": false,
+  "skippedOnboarding": true,
+  "createdAt": 1757000000000.0
+}

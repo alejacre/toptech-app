@@ -1,0 +1,27 @@
+{
+  "feature": "cvRoast",
+  "name": "cv roast: supported paraphrases and connective language remain valid",
+  "referenceDate": "2026-08-31",
+  "sourceText": "EXPERIENCE\nSenior Software Engineer at Acme, January 2021 - March 2024. Managed 6 engineers. Built services with Python and Kubernetes. Reduced costs by 30 %.\nCERTIFICATIONS\nAWS Certified Solutions Architect.",
+  "expect": "pass",
+  "output": {
+    "sixSecondVerdict": "A credible technical profile whose strongest evidence should be easier to scan.",
+    "sections": [
+      {
+        "name": "Experience",
+        "score": 78,
+        "verdict": "The evidence is strong but can be more concise.",
+        "rewrite": "At Acme, led a 6-person engineering team and built Kubernetes services with Python, cutting costs by 30 % between January 2021 and March 2024."
+      }
+    ],
+    "hardTruths": ["The strongest measurable result is buried in the experience section."],
+    "quickWins": [
+      {
+        "action": "Surface the verified certification.",
+        "after": "AWS Certified Solutions Architect.",
+        "impact": "high"
+      }
+    ],
+    "recruiterPerspective": "The recruiter can verify the core claims but should see them sooner."
+  }
+}

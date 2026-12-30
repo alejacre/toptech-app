@@ -1,0 +1,9 @@
+[install]
+registry = "https://registry.npmjs.org/"
+
+# ESLint's rules stay in eslint.config.mjs and the format in .prettierrc: Bun reads both.
+[test]
+environment = "jsdom"
+globals = "vitest"
+preload = ["./tests/bun-preload.mjs", "./tests/setup.ts"]
+pathIgnorePatterns = ["tests/e2e/**", ".next/**", "worktrees/**"]

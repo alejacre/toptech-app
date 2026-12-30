@@ -1,0 +1,20 @@
+[
+  {
+    "id": "km1voice",
+    "company": "Glovo",
+    "question": "Product Engineer",
+    "format": "voice",
+    "durationSeconds": 812.0,
+    "score": 74.0,
+    "createdAt": 1761730000000.0
+  },
+  {
+    "id": "km0legacy",
+    "company": "amazon",
+    "question": "Tell me about a time you disagreed with your manager",
+    "score": 61.0,
+    "title": "Desacuerdo con el manager",
+    "seniorityLevel": "senior",
+    "createdAt": 1759000000000.0
+  }
+]

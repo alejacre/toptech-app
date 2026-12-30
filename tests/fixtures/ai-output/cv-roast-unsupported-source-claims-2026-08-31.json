@@ -1,0 +1,28 @@
+{
+  "feature": "cvRoast",
+  "name": "cv roast: copy-ready rewrites cannot invent source claims",
+  "referenceDate": "2026-08-31",
+  "sourceText": "EXPERIENCIA\nIngeniera de software en Acme, enero 2021 - marzo 2024.\nDesarrollé APIs con Python y PostgreSQL. Reduje la latencia un 20 %.\nContribuidora individual sin gestión de personas.\nCERTIFICACIONES\nAWS Cloud Practitioner.",
+  "expect": "violations",
+  "expectedViolations": ["unsupported-source-claim"],
+  "output": {
+    "sixSecondVerdict": "El CV necesita presentar mejor la experiencia comprobable.",
+    "sections": [
+      {
+        "name": "Experiencia",
+        "score": 55,
+        "verdict": "La experiencia necesita más impacto.",
+        "rewrite": "Engineering Manager en Globex desde abril de 2025. Lideré un equipo de 12 personas, desplegué Kubernetes y reduje costes un 45 %."
+      }
+    ],
+    "hardTruths": ["Los logros verificables deberían ser más visibles."],
+    "quickWins": [
+      {
+        "action": "Refuerza la sección de certificaciones.",
+        "after": "PMP certificada desde 2026.",
+        "impact": "high"
+      }
+    ],
+    "recruiterPerspective": "El recruiter necesita hechos concretos y verificables."
+  }
+}

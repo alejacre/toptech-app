@@ -1,0 +1,14 @@
+{
+  "feature": "cvRoast",
+  "name": "cv roast: model defers analysis back to the user (2026-08-25 acceptance)",
+  "referenceDate": "2026-08-25",
+  "expect": "violations",
+  "expectedViolations": ["internal-process"],
+  "output": {
+    "sixSecondVerdict": "Un perfil con potencial pero con afirmaciones sin resolver.",
+    "sections": [{ "name": "Idiomas", "score": 40, "verdict": "El nivel de inglés se contradice." }],
+    "hardTruths": ["Necesito que aclares el estado real de la certificación de inglés antes de enviar el CV."],
+    "quickWins": [],
+    "recruiterPerspective": "El recruiter no puede verificar el nivel de idiomas con la información actual."
+  }
+}

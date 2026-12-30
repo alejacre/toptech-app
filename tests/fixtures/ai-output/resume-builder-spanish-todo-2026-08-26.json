@@ -1,0 +1,18 @@
+{
+  "feature": "resumeBuilder",
+  "name": "resume builder: legitimate Spanish 'todo'/'sobre todo'/'Todo' and lowercase xx must pass (2026-08-26 audit)",
+  "referenceDate": "2026-08-26",
+  "allowedPlaceholders": [],
+  "expect": "pass",
+  "output": {
+    "sections": [
+      {
+        "sectionName": "Experiencia",
+        "originalText": "Migración del monolito a microservicios en Empresa S.L.",
+        "improvedText": "Lideré la migración de todo el monolito a microservicios, reduciendo la latencia un 30 %. Todo el pipeline de despliegue quedó automatizado (referencia interna xx-42).",
+        "tips": ["La métrica de adopción reforzaría el impacto, sobre todo en la sección de experiencia."]
+      }
+    ],
+    "atsKeywords": ["microservicios"]
+  }
+}

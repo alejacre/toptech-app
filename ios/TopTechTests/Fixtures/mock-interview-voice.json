@@ -1,0 +1,40 @@
+{
+  "_id": "km1voice",
+  "_creationTime": 1761730000000.5,
+  "userId": "ku1user",
+  "company": "general",
+  "companyName": "Glovo",
+  "question": "Product Engineer",
+  "questionCategory": "voice",
+  "userResponse": "",
+  "responseMethod": "voice",
+  "feedbackLevel": "honest",
+  "format": "voice",
+  "voiceSessionId": "kv1session",
+  "role": "Product Engineer",
+  "interviewType": "behavioral",
+  "language": "es",
+  "durationSeconds": 812.0,
+  "transcript": [
+    { "speaker": "interviewer", "text": "Cuéntame de ti" },
+    { "speaker": "candidate", "text": "Soy ingeniera…", "typed": true }
+  ],
+  "coachTips": [{ "turnIndex": 1.0, "question": "Cuéntame de ti", "text": "Cierra con el impacto." }],
+  "analysis": {
+    "overallScore": 74.0,
+    "verdict": "Buena estructura, falta impacto.",
+    "questions": [{ "question": "Cuéntame de ti", "score": 70.0, "summary": "Clara.", "missing": ["Cifras"] }],
+    "strengths": ["Estructura"],
+    "gaps": [{ "point": "Sin cifras", "quote": "Soy ingeniera…" }],
+    "weakestAnswer": {
+      "question": "Cuéntame de ti",
+      "original": "Soy ingeniera…",
+      "improved": "Soy ingeniera y subí la conversión un 12 %.",
+      "why": "Termina en el resultado."
+    },
+    "nextSteps": [{ "action": "Añade cifras al CV", "tool": "resume" }],
+    "deliveryNotes": "Ritmo tranquilo."
+  },
+  "jobApplicationId": "kd7job",
+  "createdAt": 1761730000000.0
+}

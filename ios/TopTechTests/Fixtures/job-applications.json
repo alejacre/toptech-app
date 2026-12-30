@@ -1,0 +1,75 @@
+[
+  {
+    "_id": "k77job1",
+    "_creationTime": 1758000000000.25,
+    "userId": "k17abc123users",
+    "company": "Cabify",
+    "role": "Senior Frontend Engineer",
+    "status": "interviewing",
+    "createdAt": 1758000000000.0,
+    "updatedAt": 1759000000000.0,
+    "location": "Madrid",
+    "workMode": "hybrid",
+    "salaryMin": 55000.0,
+    "salaryMax": 65000.0,
+    "appliedAt": 1758100000000.0,
+    "interviewAt": 1761000000000.0,
+    "interviewDates": [1760000000000.0, 1761000000000.0],
+    "statusHistory": [
+      {
+        "status": "saved",
+        "at": 1758000000000.0
+      },
+      {
+        "status": "applied",
+        "at": 1758100000000.0
+      },
+      {
+        "status": "interviewing",
+        "at": 1759000000000.0
+      }
+    ],
+    "referral": true,
+    "channel": "referral",
+    "referredBy": "Luis",
+    "contact": {
+      "name": "Marta",
+      "role": "Recruiter"
+    },
+    "nextAction": "Enviar portfolio",
+    "nextActionDueAt": 1761500000000.0
+  },
+  {
+    "_id": "k77job2",
+    "_creationTime": 1758000000000.25,
+    "userId": "k17abc123users",
+    "company": "Cabify",
+    "role": "Senior Frontend Engineer",
+    "status": "wishlist",
+    "createdAt": 1758000000000.0,
+    "updatedAt": 1759000000000.0
+  },
+  {
+    "_id": "k77job3",
+    "_creationTime": 1758000000000.25,
+    "userId": "k17abc123users",
+    "company": "Cabify",
+    "role": "Senior Frontend Engineer",
+    "status": "interview",
+    "createdAt": 1758000000000.0,
+    "updatedAt": 1759000000000.0,
+    "offerOutcome": "pending"
+  },
+  {
+    "_id": "k77job4",
+    "_creationTime": 1758000000000.25,
+    "userId": "k17abc123users",
+    "company": "Cabify",
+    "role": "Senior Frontend Engineer",
+    "status": "archived",
+    "createdAt": 1758000000000.0,
+    "updatedAt": 1759000000000.0,
+    "closeReason": "Puesto cerrado",
+    "closedBy": "company"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "sourceLanguage": "es",
+  "strings": {
+    "CFBundleDisplayName": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TŌPTĒCH"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TŌPTĒCH"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TŌPTĒCH"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TŌPTĒCH"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The camera lets you scan your CV in CV Roast."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La cámara se usa para escanear tu CV en CV Roast."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'appareil photo te permet de scanner ton CV dans CV Roast."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La fotocamera ti permette di scansionare il tuo CV in CV Roast."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Mock Interview, your voice is sent to OpenAI, with the transcript, your CV and the job description, to run the interview."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Mock Interview, tu voz se envía a OpenAI, junto con la transcripción, tu CV y la oferta, para hacer la entrevista."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour Mock Interview, ta voix est envoyée à OpenAI, avec la transcription, ton CV et l'offre, pour mener l'entretien."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per Mock Interview, la tua voce viene inviata a OpenAI, con la trascrizione, il tuo CV e l'offerta, per fare il colloquio."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

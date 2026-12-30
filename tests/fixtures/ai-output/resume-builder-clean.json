@@ -1,0 +1,27 @@
+{
+  "feature": "resumeBuilder",
+  "name": "resume builder: clean output with legitimate edge content must pass",
+  "referenceDate": "2026-08-24",
+  "allowedPlaceholders": ["[freelance/part-time - especificar]"],
+  "expect": "pass",
+  "output": {
+    "sections": [
+      {
+        "sectionName": "Experiencia",
+        "originalText": "Desarrolladora backend | Empresa S.L. | 2021 - 2024",
+        "improvedText": "Desarrolladora backend en Empresa S.L. (2021 - 2024). Lideré la migración a microservicios reduciendo la latencia un 30 %. Colaboración externa [freelance/part-time - especificar].",
+        "tips": [
+          "El alcance de gestión de personas y los reportes directos debe ser coherente en todo el CV.",
+          "Cada fecha debe ser coherente y verificable antes de publicar la sección."
+        ]
+      },
+      {
+        "sectionName": "Formación",
+        "originalText": "Máster en Data Engineering",
+        "improvedText": "Máster en Data Engineering en curso, finalización prevista en 2027. Certificación AWS Solutions Architect, válida hasta 2028.",
+        "tips": ["La sección debe contener solo información respaldada y sin datos pendientes."]
+      }
+    ],
+    "atsKeywords": ["microservicios", "aws", "backend"]
+  }
+}

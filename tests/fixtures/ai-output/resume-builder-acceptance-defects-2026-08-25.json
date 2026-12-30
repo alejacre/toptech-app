@@ -1,0 +1,23 @@
+{
+  "feature": "resumeBuilder",
+  "name": "resume builder: defects observed in production acceptance (2026-08-25)",
+  "referenceDate": "2026-08-25",
+  "allowedPlaceholders": [],
+  "sourceText": "Español nativo; inglés C2 certificado (certificación pendiente).\nDesarrolladora backend en Empresa S.L. desde 2021.",
+  "expect": "violations",
+  "expectedViolations": ["certification-status-upgrade", "editorial-directive"],
+  "output": {
+    "sections": [
+      {
+        "sectionName": "Idiomas",
+        "originalText": "Español nativo; inglés C2 certificado.",
+        "improvedText": "Español nativo. Certificación de inglés C2 en curso.",
+        "tips": [
+          "Explica el impacto de cada certificación y considera añadir la fecha de obtención.",
+          "Revisa la coherencia de los niveles de idioma en todo el CV."
+        ]
+      }
+    ],
+    "atsKeywords": ["inglés"]
+  }
+}

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>TŌPTĒCH</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>es</string>
+		<string>en</string>
+		<string>fr</string>
+		<string>it</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>es.toptech.app.auth</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>$(TOPTECH_URL_SCHEME)</string>
+			</array>
+		</dict>
+	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<!-- Lets Debug reach the local Next.js dev server; https everywhere else. -->
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>La cámara se usa para escanear tu CV en CV Roast.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Para Mock Interview, tu voz se envía a OpenAI, junto con la transcripción, tu CV y la oferta, para hacer la entrevista.</string>
+	<key>TopTechConvexURL</key>
+	<string>$(TOPTECH_CONVEX_URL)</string>
+	<key>TopTechWebBaseURL</key>
+	<string>$(TOPTECH_WEB_BASE_URL)</string>
+	<key>TopTechLinkedInAuth</key>
+	<string>$(TOPTECH_LINKEDIN_AUTH)</string>
+	<key>TopTechAppleSignIn</key>
+	<string>$(TOPTECH_APPLE_SIGN_IN)</string>
+	<key>TopTechEnvironment</key>
+	<string>$(TOPTECH_ENVIRONMENT)</string>
+	<key>TopTechURLScheme</key>
+	<string>$(TOPTECH_URL_SCHEME)</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Aspekta-400.ttf</string>
+		<string>Aspekta-700.ttf</string>
+		<string>Aspekta-800.ttf</string>
+		<string>TopTechMacrons-400.otf</string>
+		<string>TopTechMacrons-700.otf</string>
+		<string>TopTechMacrons-800.otf</string>
+	</array>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>

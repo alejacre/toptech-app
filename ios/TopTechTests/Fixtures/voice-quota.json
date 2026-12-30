@@ -1,0 +1,8 @@
+{
+  "unlimited": false,
+  "limitSeconds": 3600.0,
+  "usedSeconds": 900.0,
+  "remainingSeconds": 2700.0,
+  "window": "subscription",
+  "trial": false
+}

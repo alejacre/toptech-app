@@ -1,0 +1,347 @@
+{
+  "app.applications.advance": { "es": "Avanzar", "en": "Move on", "fr": "Avancer", "it": "Avanza" },
+  "app.applications.discard.message": {
+    "es": "Lo que has cambiado en esta candidatura no se guardará.",
+    "en": "What you changed in this application won't be saved.",
+    "fr": "Ce que tu as modifié dans cette candidature ne sera pas enregistré.",
+    "it": "Le modifiche a questa candidatura non verranno salvate."
+  },
+  "app.applications.discard.title": {
+    "es": "¿Descartar los cambios?",
+    "en": "Discard your changes?",
+    "fr": "Abandonner les modifications ?",
+    "it": "Eliminare le modifiche?"
+  },
+  "app.applications.empty.desc": {
+    "es": "Guarda una oferta y prepárala con CV Roast y Mock Interview.",
+    "en": "Save a job and prepare it with CV Roast and Mock Interview.",
+    "fr": "Enregistre une offre et prépare-la avec CV Roast et Mock Interview.",
+    "it": "Salva un'offerta e preparala con CV Roast e Mock Interview."
+  },
+  "app.applications.emptyFilter.showAll": {
+    "es": "Ver todas",
+    "en": "Show all",
+    "fr": "Tout afficher",
+    "it": "Mostra tutte"
+  },
+  "app.applications.emptyFilter.title": {
+    "es": "No tienes candidaturas en este estado",
+    "en": "No applications with this status",
+    "fr": "Aucune candidature avec ce statut",
+    "it": "Nessuna candidatura con questo stato"
+  },
+  "app.applications.interviewDate": {
+    "es": "Entrevista: {date}",
+    "en": "Interview: {date}",
+    "fr": "Entretien : {date}",
+    "it": "Colloquio: {date}"
+  },
+  "app.applications.reminder.body": {
+    "es": "Tu entrevista se acerca. Practica con Mock Interview antes de que empiece.",
+    "en": "Your interview is coming up. Practise with Mock Interview before it starts.",
+    "fr": "Ton entretien approche. Entraîne-toi avec Mock Interview avant qu'il commence.",
+    "it": "Il tuo colloquio si avvicina. Esercitati con Mock Interview prima che inizi."
+  },
+  "app.applications.reminder.denied": {
+    "es": "Las notificaciones están desactivadas para TŌPTĒCH. Actívalas en Ajustes para recibir el recordatorio.",
+    "en": "Notifications are off for TŌPTĒCH. Turn them on in Settings to get the reminder.",
+    "fr": "Les notifications sont désactivées pour TŌPTĒCH. Active-les dans Réglages pour recevoir le rappel.",
+    "it": "Le notifiche sono disattivate per TŌPTĒCH. Attivale in Impostazioni per ricevere il promemoria."
+  },
+  "app.applications.reminder.toggle": {
+    "es": "Avisarme antes de la entrevista",
+    "en": "Remind me before the interview",
+    "fr": "Me prévenir avant l'entretien",
+    "it": "Avvisami prima del colloquio"
+  },
+  "app.applications.roleAtCompany": {
+    "es": "{role} en {company}",
+    "en": "{role} at {company}",
+    "fr": "{role} chez {company}",
+    "it": "{role} presso {company}"
+  },
+  "app.auth.error.appleFailed": {
+    "es": "No se pudo entrar con Apple. Inténtalo de nuevo o entra con email.",
+    "en": "Could not sign in with Apple. Try again or use your email.",
+    "fr": "Impossible de se connecter avec Apple. Réessaie ou utilise ton email.",
+    "it": "Accesso con Apple non riuscito. Riprova o usa la tua email."
+  },
+  "app.auth.error.cancelled": {
+    "es": "Inicio de sesión cancelado.",
+    "en": "Sign-in cancelled.",
+    "fr": "Connexion annulée.",
+    "it": "Accesso annullato."
+  },
+  "app.auth.error.network": {
+    "es": "Sin conexión. Revisa tu red e inténtalo de nuevo.",
+    "en": "No connection. Check your network and try again.",
+    "fr": "Pas de connexion. Vérifie ton réseau et réessaie.",
+    "it": "Nessuna connessione. Controlla la rete e riprova."
+  },
+  "app.auth.error.oauthEmailNotVerified": {
+    "es": "Tu cuenta de ese proveedor no tiene el email verificado. Verifícalo allí o entra con email y contraseña.",
+    "en": "That account's email is not verified. Verify it with the provider or sign in with email and password.",
+    "fr": "L'email de ce compte n'est pas vérifié. Vérifie-le chez le fournisseur ou connecte-toi avec email et mot de passe.",
+    "it": "L'email di quell'account non è verificata. Verificala presso il provider o accedi con email e password."
+  },
+  "app.auth.error.providerDisabled": {
+    "es": "Este método de acceso no está disponible ahora. Entra con email y contraseña.",
+    "en": "This sign-in method is not available right now. Use email and password.",
+    "fr": "Ce mode de connexion n'est pas disponible pour le moment. Utilise email et mot de passe.",
+    "it": "Questo metodo di accesso non è disponibile ora. Usa email e password."
+  },
+  "app.auth.namePlaceholder": { "es": "Tu nombre", "en": "Your name", "fr": "Ton prénom", "it": "Il tuo nome" },
+  "app.auth.newPasswordPlaceholder": {
+    "es": "Mínimo 8 caracteres",
+    "en": "At least 8 characters",
+    "fr": "Minimum 8 caractères",
+    "it": "Minimo 8 caratteri"
+  },
+  "app.auth.passwordPlaceholder": {
+    "es": "Tu contraseña",
+    "en": "Your password",
+    "fr": "Ton mot de passe",
+    "it": "La tua password"
+  },
+  "app.common.error.load": {
+    "es": "No se pudieron cargar los datos.",
+    "en": "Could not load the data.",
+    "fr": "Impossible de charger les données.",
+    "it": "Impossibile caricare i dati."
+  },
+  "app.common.offline": {
+    "es": "Sin conexión. Ves los últimos datos; se actualizarán al volver la red.",
+    "en": "No connection. You're seeing the latest data; it will update when you're back online.",
+    "fr": "Pas de connexion. Tu vois les dernières données ; elles se mettront à jour au retour du réseau.",
+    "it": "Nessuna connessione. Vedi gli ultimi dati; si aggiorneranno quando torna la rete."
+  },
+  "app.common.retry": { "es": "Reintentar", "en": "Try again", "fr": "Réessayer", "it": "Riprova" },
+  "app.cvRoast.analyzing.background": {
+    "es": "Puedes salir de la app: verás el análisis al volver.",
+    "en": "You can leave the app: you'll see the analysis when you're back.",
+    "fr": "Tu peux quitter l'app : tu verras l'analyse à ton retour.",
+    "it": "Puoi uscire dall'app: vedrai l'analisi al tuo ritorno."
+  },
+  "app.cvRoast.analyzing.title": {
+    "es": "Analizando tu CV",
+    "en": "Analysing your CV",
+    "fr": "Analyse de ton CV",
+    "it": "Analisi del tuo CV"
+  },
+  "app.cvRoast.application.label": {
+    "es": "Candidatura",
+    "en": "Application",
+    "fr": "Candidature",
+    "it": "Candidatura"
+  },
+  "app.cvRoast.application.none": { "es": "Ninguna", "en": "None", "fr": "Aucune", "it": "Nessuna" },
+  "app.cvRoast.collapsed": { "es": "Plegado", "en": "Collapsed", "fr": "Replié", "it": "Compresso" },
+  "app.cvRoast.error.fileTooLarge": {
+    "es": "El archivo debe pesar menos de 5 MB",
+    "en": "The file must be under 5 MB",
+    "fr": "Le fichier doit faire moins de 5 Mo",
+    "it": "Il file deve pesare meno di 5 MB"
+  },
+  "app.cvRoast.error.requestTooLarge": {
+    "es": "Tu CV es demasiado pesado para enviarlo. Prueba con un PDF más ligero o con una foto de la primera página.",
+    "en": "Your CV is too large to send. Try a lighter PDF or a photo of the first page.",
+    "fr": "Ton CV est trop lourd pour être envoyé. Essaie un PDF plus léger ou une photo de la première page.",
+    "it": "Il tuo CV è troppo pesante da inviare. Prova con un PDF più leggero o con una foto della prima pagina."
+  },
+  "app.cvRoast.error.unreadable": {
+    "es": "No hemos podido leer este archivo. Prueba con otro PDF o DOCX, o con una foto de tu CV.",
+    "en": "We couldn't read this file. Try another PDF or DOCX, or a photo of your CV.",
+    "fr": "Nous n'avons pas pu lire ce fichier. Essaie un autre PDF ou DOCX, ou une photo de ton CV.",
+    "it": "Non siamo riusciti a leggere questo file. Prova con un altro PDF o DOCX, o con una foto del tuo CV."
+  },
+  "app.cvRoast.expanded": { "es": "Desplegado", "en": "Expanded", "fr": "Déplié", "it": "Espanso" },
+  "app.cvRoast.failed.generic": {
+    "es": "El análisis se detuvo por un fallo inesperado del servicio. Inténtalo de nuevo en unos minutos; si vuelve a pasar, informa del problema.",
+    "en": "The analysis stopped because of an unexpected service error. Try again in a few minutes; if it happens again, report the problem.",
+    "fr": "L'analyse s'est arrêtée à cause d'une erreur inattendue du service. Réessaie dans quelques minutes ; si cela se reproduit, signale le problème.",
+    "it": "L'analisi si è interrotta per un errore imprevisto del servizio. Riprova tra qualche minuto; se succede di nuovo, segnala il problema."
+  },
+  "app.cvRoast.failed.title": {
+    "es": "No se pudo analizar tu CV",
+    "en": "Your CV couldn't be analyzed",
+    "fr": "Impossible d'analyser ton CV",
+    "it": "Non è stato possibile analizzare il tuo CV"
+  },
+  "app.cvRoast.impactCritical": { "es": "Crítico", "en": "Critical", "fr": "Critique", "it": "Critico" },
+  "app.cvRoast.notFound": {
+    "es": "No encontramos este análisis.",
+    "en": "We couldn't find this analysis.",
+    "fr": "Analyse introuvable.",
+    "it": "Analisi non trovata."
+  },
+  "app.cvRoast.planLimit": {
+    "es": "Tu plan actual no incluye más análisis de CV Roast.",
+    "en": "Your current plan has no CV Roast analyses left.",
+    "fr": "Ton plan actuel n'inclut plus d'analyses CV Roast.",
+    "it": "Il tuo piano attuale non include altre analisi CV Roast."
+  },
+  "app.cvRoast.reportBody": {
+    "es": "Hola,\n\nHe encontrado un problema en CV Roast:\n\n[Describe qué ocurrió]\n\n¡Gracias!",
+    "en": "Hi,\n\nI found a problem in CV Roast:\n\n[Describe what happened]\n\nThanks!",
+    "fr": "Bonjour,\n\nJ'ai rencontré un problème dans CV Roast :\n\n[Décris ce qui s'est passé]\n\nMerci !",
+    "it": "Ciao,\n\nHo trovato un problema in CV Roast:\n\n[Descrivi cosa è successo]\n\nGrazie!"
+  },
+  "app.cvRoast.reportProblem": {
+    "es": "Reportar problema",
+    "en": "Report problem",
+    "fr": "Signaler un problème",
+    "it": "Segnala problema"
+  },
+  "app.cvRoast.reportSubject": {
+    "es": "Bug en CV Roast",
+    "en": "Bug in CV Roast",
+    "fr": "Bug dans CV Roast",
+    "it": "Bug in CV Roast"
+  },
+  "app.cvRoast.source.change": { "es": "Cambiar", "en": "Change", "fr": "Changer", "it": "Cambia" },
+  "app.cvRoast.source.photo": { "es": "Foto", "en": "Photo", "fr": "Photo", "it": "Foto" },
+  "app.cvRoast.source.scan": { "es": "Escanear", "en": "Scan", "fr": "Scanner", "it": "Scansiona" },
+  "app.cvRoast.tryAgain": { "es": "Intentar de nuevo", "en": "Try again", "fr": "Réessayer", "it": "Riprova" },
+  "app.home.interviewPrep.practice": {
+    "es": "Practica con una entrevista simulada para el puesto de {role}.",
+    "en": "Practise with a mock interview for the {role} role.",
+    "fr": "Entraîne-toi avec un entretien simulé pour le poste de {role}.",
+    "it": "Esercitati con un colloquio simulato per il ruolo di {role}."
+  },
+  "app.home.interviewPrep.when": {
+    "es": "{days, plural, =0 {Es hoy.} =1 {Es mañana.} other {Es en # días.}}",
+    "en": "{days, plural, =0 {It's today.} =1 {It's tomorrow.} other {It's in # days.}}",
+    "fr": "{days, plural, =0 {C'est aujourd'hui.} =1 {C'est demain.} other {C'est dans # jours.}}",
+    "it": "{days, plural, =0 {È oggi.} =1 {È domani.} other {È tra # giorni.}}"
+  },
+  "app.interview.coachLabel": {
+    "es": "Consejo que solo ves tú",
+    "en": "Tip only you can see",
+    "fr": "Conseil visible uniquement par toi",
+    "it": "Consiglio che vedi solo tu"
+  },
+  "app.interview.contextNoCv": {
+    "es": "Marina no tiene tu CV. Analízalo en CV Roast y podrá leerlo.",
+    "en": "Marina doesn't have your CV. Analyse it in CV Roast and she can read it.",
+    "fr": "Marina n'a pas ton CV. Analyse-le dans CV Roast et elle pourra le lire.",
+    "it": "Marina non ha il tuo CV. Analizzalo in CV Roast e potrà leggerlo."
+  },
+  "app.interview.contextOfferNoCv": {
+    "es": "Marina ha leído la oferta de {company}, pero no tiene tu CV. Analízalo en CV Roast y podrá leerlo.",
+    "en": "Marina has read the {company} job description, but she doesn't have your CV. Analyse it in CV Roast and she can read it.",
+    "fr": "Marina a lu l'offre de {company}, mais elle n'a pas ton CV. Analyse-le dans CV Roast et elle pourra le lire.",
+    "it": "Marina ha letto l'offerta di {company}, ma non ha il tuo CV. Analizzalo in CV Roast e potrà leggerlo."
+  },
+  "app.interview.cvOption": {
+    "es": "{title} ({date})",
+    "en": "{title} ({date})",
+    "fr": "{title} ({date})",
+    "it": "{title} ({date})"
+  },
+  "app.interview.micDeniedBody": {
+    "es": "Marina necesita oír tus respuestas. Activa el micrófono para TŌPTĒCH en Ajustes y, al volver, empezará la entrevista. También puedes responder por escrito.",
+    "en": "Marina needs to hear your answers. Turn on the microphone for TŌPTĒCH in Settings and the interview starts when you come back. You can also answer in writing.",
+    "fr": "Marina doit entendre tes réponses. Active le micro pour TŌPTĒCH dans Réglages : l'entretien commencera à ton retour. Tu peux aussi répondre par écrit.",
+    "it": "Marina deve sentire le tue risposte. Attiva il microfono per TŌPTĒCH in Impostazioni e al ritorno il colloquio inizierà. Puoi anche rispondere per iscritto."
+  },
+  "app.interview.moreCompanies": { "es": "Más", "en": "More", "fr": "Plus", "it": "Altro" },
+  "app.interview.notSavedBody": {
+    "es": "Se cortó la conexión al cerrar la llamada. La transcripción sigue en este móvil: vuelve a guardarla cuando tengas conexión.",
+    "en": "The connection dropped as the call closed. The transcript is still on this phone: save it again once you are back online.",
+    "fr": "La connexion a coupé à la fin de l'appel. La transcription est encore sur ce téléphone : enregistre-la à nouveau quand tu as du réseau.",
+    "it": "La connessione si è interrotta alla chiusura della chiamata. La trascrizione è ancora su questo telefono: salvala di nuovo quando torni online."
+  },
+  "app.interview.openSettings": {
+    "es": "Abrir Ajustes",
+    "en": "Open Settings",
+    "fr": "Ouvrir Réglages",
+    "it": "Apri Impostazioni"
+  },
+  "app.interview.pendingTitle": {
+    "es": "Tu entrevista de {role} en {company} no tiene informe todavía",
+    "en": "Your {role} interview at {company} doesn't have a report yet",
+    "fr": "Ton entretien de {role} chez {company} n'a pas encore de rapport",
+    "it": "Il tuo colloquio di {role} presso {company} non ha ancora un report"
+  },
+  "app.interview.privacy": {
+    "es": "Para hacer la entrevista enviamos a OpenAI tu voz, la transcripción, tu CV y la oferta. OpenAI no guarda el audio; nosotros guardamos la transcripción para tu informe.",
+    "en": "To run the interview we send your voice, the transcript, your CV and the job description to OpenAI. OpenAI does not keep the audio; we keep the transcript for your report.",
+    "fr": "Pour mener l'entretien, nous envoyons à OpenAI ta voix, la transcription, ton CV et l'offre. OpenAI ne garde pas l'audio ; nous gardons la transcription pour ton rapport.",
+    "it": "Per fare il colloquio inviamo a OpenAI la tua voce, la trascrizione, il tuo CV e l'offerta. OpenAI non conserva l'audio; noi conserviamo la trascrizione per il tuo report."
+  },
+  "app.interview.reportNotFound": {
+    "es": "No encontramos este informe.",
+    "en": "We couldn't find this report.",
+    "fr": "Nous ne trouvons pas ce rapport.",
+    "it": "Non troviamo questo report."
+  },
+  "app.interview.retrySave": {
+    "es": "Reintentar guardar",
+    "en": "Try saving again",
+    "fr": "Réessayer d'enregistrer",
+    "it": "Riprova a salvare"
+  },
+  "app.interview.savingBody": {
+    "es": "En cuanto se guarde, Marina prepara tu informe.",
+    "en": "Once it is saved, Marina prepares your report.",
+    "fr": "Dès qu'il est enregistré, Marina prépare ton rapport.",
+    "it": "Appena è salvato, Marina prepara il tuo report."
+  },
+  "app.interview.savingTitle": {
+    "es": "Guardando la entrevista…",
+    "en": "Saving the interview…",
+    "fr": "Enregistrement de l'entretien…",
+    "it": "Salvataggio del colloquio…"
+  },
+  "app.plan.basic": { "es": "Plan Basic", "en": "Basic plan", "fr": "Plan Basic", "it": "Piano Basic" },
+  "app.plan.label": { "es": "Tu plan", "en": "Your plan", "fr": "Ton forfait", "it": "Il tuo piano" },
+  "app.plan.notIncluded": {
+    "es": "Esta herramienta no está incluida en tu plan actual.",
+    "en": "This tool is not included in your current plan.",
+    "fr": "Cet outil n'est pas inclus dans ton plan actuel.",
+    "it": "Questo strumento non è incluso nel tuo piano attuale."
+  },
+  "app.plan.notIncludedShort": {
+    "es": "No incluida en tu plan",
+    "en": "Not in your plan",
+    "fr": "Non inclus dans ton plan",
+    "it": "Non inclusa nel tuo piano"
+  },
+  "app.profile.delete.finalMessage": {
+    "es": "Tu cuenta y todos tus datos se borrarán ahora. No se puede deshacer.",
+    "en": "Your account and all your data will be erased now. This cannot be undone.",
+    "fr": "Ton compte et toutes tes données seront effacés maintenant. C'est irréversible.",
+    "it": "Il tuo account e tutti i tuoi dati verranno cancellati ora. Non si può annullare."
+  },
+  "app.profile.delete.finalTitle": {
+    "es": "¿Seguro que quieres eliminar tu cuenta?",
+    "en": "Are you sure you want to delete your account?",
+    "fr": "Es-tu sûr de vouloir supprimer ton compte ?",
+    "it": "Vuoi davvero eliminare il tuo account?"
+  },
+  "app.profile.delete.ownerError": {
+    "es": "Eres propietario de una organización. Transfiere la propiedad o archiva la organización antes de eliminar tu cuenta.",
+    "en": "You own an organization. Transfer ownership or archive it before deleting your account.",
+    "fr": "Tu es propriétaire d'une organisation. Transfère la propriété ou archive-la avant de supprimer ton compte.",
+    "it": "Sei proprietario di un'organizzazione. Trasferisci la proprietà o archiviala prima di eliminare il tuo account."
+  },
+  "app.profile.photoError": {
+    "es": "No se pudo actualizar la foto. Inténtalo de nuevo.",
+    "en": "Could not update the photo. Please try again.",
+    "fr": "Impossible de mettre à jour la photo. Réessaie.",
+    "it": "Impossibile aggiornare la foto. Riprova."
+  },
+  "app.tabs.home": { "es": "Inicio", "en": "Home", "fr": "Accueil", "it": "Home" },
+  "app.tools.cvRoast.desc": {
+    "es": "Analiza tu CV y te dice qué cambiar.",
+    "en": "Analyses your CV and tells you what to change.",
+    "fr": "Analyse ton CV et te dit quoi changer.",
+    "it": "Analizza il tuo CV e ti dice cosa cambiare."
+  },
+  "app.tools.mockInterview.desc": {
+    "es": "Practica una entrevista por voz y recibe un informe.",
+    "en": "Practise an interview by voice and get a report.",
+    "fr": "Entraîne-toi à un entretien à l'oral et reçois un rapport.",
+    "it": "Fai pratica con un colloquio a voce e ricevi un report."
+  }
+}

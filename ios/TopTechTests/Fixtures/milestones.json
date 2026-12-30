@@ -1,0 +1,47 @@
+{
+  "milestones": [
+    {
+      "id": "personal:cv_updated",
+      "instanceId": "k97um1",
+      "key": "cv_updated",
+      "type": "cv",
+      "status": "completed",
+      "required": true,
+      "scope": "personal",
+      "source": "feature_use",
+      "overdue": false,
+      "completedAt": 1760000000000.0,
+      "updatedAt": 1760000000000.0,
+      "persisted": true,
+      "migratedFromLegacy": false,
+      "sortOrder": 100.0
+    },
+    {
+      "id": "template:k97tpl1",
+      "templateId": "k97tpl1",
+      "title": "AWS Cloud Practitioner",
+      "type": "certification",
+      "status": "available",
+      "required": false,
+      "scope": "cohort",
+      "organizationId": "k97org1",
+      "organizationName": "Bootcamp X",
+      "cohortId": "k97co1",
+      "cohortName": "Otoño 2026",
+      "source": null,
+      "dueAt": 1765000000000.0,
+      "overdue": false,
+      "persisted": false,
+      "migratedFromLegacy": false,
+      "sortOrder": 300.0
+    }
+  ],
+  "completedCount": 1.0,
+  "waivedCount": 0.0,
+  "resolvedCount": 1.0,
+  "totalCount": 2.0,
+  "requiredCount": 1.0,
+  "requiredResolvedCount": 1.0,
+  "overdueCount": 0.0,
+  "progressPercent": 50.0
+}

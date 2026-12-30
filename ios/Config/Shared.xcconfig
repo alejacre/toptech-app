@@ -1,0 +1,4 @@
+// Shared build settings for every configuration of the app target.
+// URLs are public endpoints, never secrets. `$()` keeps `//` from starting a comment.
+
+TOPTECH_URL_SCHEME = toptech

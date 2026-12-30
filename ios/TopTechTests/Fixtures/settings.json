@@ -1,0 +1,7 @@
+{
+  "rateLimit.default.windowMs": 3600000.0,
+  "rateLimit.default.maxRequests": 15.0,
+  "hero.stat1.label": "📊 CVs analizados",
+  "coaching.bookingUrl": "",
+  "cleanup.purgeUnreferencedUploads": false
+}

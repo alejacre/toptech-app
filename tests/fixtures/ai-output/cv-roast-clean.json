@@ -1,0 +1,48 @@
+{
+  "feature": "cvRoast",
+  "name": "cv roast: clean output with validator-authored audit messages must pass",
+  "referenceDate": "2026-08-24",
+  "expect": "pass",
+  "output": {
+    "atsScore": {
+      "score": 62,
+      "keywordsFound": ["python", "aws"],
+      "keywordsMissing": ["docker"],
+      "formatIssues": ["Las tablas dificultan el parseo ATS."]
+    },
+    "overallScore": 58,
+    "percentile": "needs_improvement",
+    "sixSecondVerdict": "Un perfil sólido escondido detrás de un formato confuso.",
+    "sections": [
+      {
+        "name": "Resumen",
+        "score": 55,
+        "verdict": "El resumen describe tareas en vez de logros.",
+        "current": "Desarrolladora con experiencia en varios proyectos.",
+        "rewrite": "Ingeniera de datos con 8 años de experiencia liderando pipelines en AWS que procesan 2 M de eventos diarios."
+      }
+    ],
+    "hardTruths": [
+      "Elimina la edad y la fecha de nacimiento del CV; son datos personales innecesarios y no deben influir en la evaluación.",
+      "El CV contiene fechas futuras (febrero de 2027) o cronologías invertidas; corrige cada periodo y deja claro qué está realmente en curso.",
+      "Quedan placeholders y campos sin completar; sustitúyelos por datos reales o elimina esas afirmaciones antes de enviar el CV.",
+      "El campo dato por definir aparece sin completar y la afirmación asociada no es verificable."
+    ],
+    "quickWins": [
+      {
+        "action": "Cuantifica el impacto del último proyecto con métricas que ya aparecen en el CV.",
+        "after": "Responsable del equipo de datos desde marzo de 2024, con reducción del 30 % en costes de infraestructura.",
+        "impact": "high",
+        "title": "Cuantifica tu impacto",
+        "before": "Responsable del equipo de datos."
+      }
+    ],
+    "recruiterPerspective": "El recruiter percibe experiencia real pero necesita ver resultados medibles antes de avanzar. La estructura actual obliga a buscar la información clave.",
+    "methodologyScores": {
+      "atsCompatibility": 18,
+      "firstImpression": 14,
+      "contentAchievements": 16,
+      "professionalism": 10
+    }
+  }
+}

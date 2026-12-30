@@ -1,0 +1,90 @@
+{
+  "cvRoasts": [
+    {
+      "id": "k57roast1",
+      "type": "cv",
+      "brutalityLevel": "brutal",
+      "verdict": "Tiene base, pero no vende",
+      "createdAt": 1760000000000.0
+    }
+  ],
+  "salaryAnalyses": [
+    {
+      "id": "k57salary1",
+      "type": "salary",
+      "role": "Frontend Engineer",
+      "location": "Madrid",
+      "countryCode": "ES",
+      "currencyCode": "EUR",
+      "payPeriod": "year",
+      "locale": "es",
+      "baseRange": {
+        "low": 42000.0,
+        "median": 50000.0,
+        "high": 61000.0
+      },
+      "createdAt": 1759000000000.0
+    }
+  ],
+  "linkedinReviews": [
+    {
+      "id": "k57li1",
+      "type": "linkedin",
+      "score": 71.0,
+      "verdict": "Headline genérico",
+      "createdAt": 1758000000000.0
+    }
+  ],
+  "mockInterviews": [
+    {
+      "id": "k57mi1",
+      "type": "interview",
+      "company": "amazon",
+      "question": "Tell me about a time…",
+      "score": 68.0,
+      "createdAt": 1758500000000.0
+    }
+  ],
+  "coverLetters": [
+    {
+      "id": "k57cl1",
+      "type": "coverLetter",
+      "company": "Glovo",
+      "role": "Staff Engineer",
+      "createdAt": 1758600000000.0
+    }
+  ],
+  "generatedResumes": [
+    {
+      "id": "k57gr1",
+      "type": "resume",
+      "targetRole": null,
+      "createdAt": 1758700000000.0
+    }
+  ],
+  "resumeDocuments": [
+    {
+      "id": "k57rd1",
+      "type": "resumeDocument",
+      "title": "Mi CV",
+      "updatedAt": 1758800000000.0,
+      "createdAt": 1758700000000.0
+    }
+  ],
+  "jobApplications": [
+    {
+      "id": "k57job1",
+      "type": "jobApplication",
+      "company": "Cabify",
+      "role": "Senior Frontend Engineer",
+      "status": "interviewing",
+      "createdAt": 1758900000000.0
+    }
+  ],
+  "selfMaps": [
+    {
+      "id": "k57sm1",
+      "createdAt": 1757500000000.0
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "convex/accountData.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 2
+    }
+  },
+  "convex/achievements.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 2
+    }
+  },
+  "convex/admin.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 11
+    }
+  },
+  "convex/aiSpend.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 1
+    }
+  },
+  "convex/aiUsageReservations.ts": {
+    "@convex-dev/no-filter-in-query": {
+      "count": 1
+    }
+  },
+  "convex/applicationWorkspace.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 2
+    }
+  },
+  "convex/asrEvalQueries.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 2
+    }
+  },
+  "convex/auth.config.ts": {
+    "@convex-dev/no-process-env": {
+      "count": 1
+    }
+  },
+  "convex/b2bMcp.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 1
+    }
+  },
+  "convex/billing.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 10
+    }
+  },
+  "convex/careerDiagnosticLeads.ts": {
+    "@convex-dev/no-filter-in-query": {
+      "count": 1
+    }
+  },
+  "convex/cohortEnrollments.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 3
+    }
+  },
+  "convex/cohorts.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 4
+    }
+  },
+  "convex/crons.ts": {
+    "@convex-dev/no-top-of-hour-crons": {
+      "count": 5
+    }
+  },
+  "convex/dailyOffers.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 1
+    }
+  },
+  "convex/enterpriseLeads.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 1
+    }
+  },
+  "convex/lib/billingHelpers.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 1
+    }
+  },
+  "convex/lib/bridgeAuth.ts": {
+    "@convex-dev/no-process-env": {
+      "count": 2
+    }
+  },
+  "convex/lib/careerDiagnostic.ts": {
+    "@convex-dev/no-process-env": {
+      "count": 1
+    }
+  },
+  "convex/lib/dailyOffers/gate.ts": {
+    "@convex-dev/no-process-env": {
+      "count": 2
+    }
+  },
+  "convex/lib/dailyOffers/sources.ts": {
+    "@convex-dev/no-process-env": {
+      "count": 1
+    }
+  },
+  "convex/lib/jobSearchEmailGate.ts": {
+    "@convex-dev/no-process-env": {
+      "count": 3
+    }
+  },
+  "convex/lib/organizationAuth.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 2
+    }
+  },
+  "convex/lib/organizationProgressFeature.ts": {
+    "@convex-dev/no-process-env": {
+      "count": 1
+    }
+  },
+  "convex/lib/preparation.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 1
+    }
+  },
+  "convex/lib/providers/openai.ts": {
+    "@convex-dev/no-process-env": {
+      "count": 1
+    }
+  },
+  "convex/lib/userLookup.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 1
+    }
+  },
+  "convex/lib/voiceQuota.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 1
+    }
+  },
+  "convex/lib/whisper.ts": {
+    "@convex-dev/no-process-env": {
+      "count": 1
+    }
+  },
+  "convex/milestones.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 8
+    }
+  },
+  "convex/mockInterviews.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 2
+    }
+  },
+  "convex/newsletter.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 5
+    }
+  },
+  "convex/newsletterEditions.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 4
+    }
+  },
+  "convex/organizationMemberships.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 6
+    }
+  },
+  "convex/organizationProgress.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 5
+    }
+  },
+  "convex/organizations.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 1
+    }
+  },
+  "convex/resumeDocuments.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 4
+    }
+  },
+  "convex/retention.ts": {
+    "@convex-dev/no-filter-in-query": {
+      "count": 2
+    }
+  },
+  "convex/schema.ts": {
+    "@convex-dev/no-duplicate-indexes": {
+      "count": 20
+    }
+  },
+  "convex/staff.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 2
+    }
+  },
+  "convex/tableCounts.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 2
+    }
+  },
+  "convex/tts.ts": {
+    "@convex-dev/no-process-env": {
+      "count": 1
+    }
+  },
+  "convex/users.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 2
+    }
+  },
+  "convex/voiceInterviews.ts": {
+    "@convex-dev/no-collect-in-query": {
+      "count": 1
+    },
+    "@convex-dev/no-process-env": {
+      "count": 1
+    }
+  },
+  "src/app/[locale]/(app)/profile/_components/billing-section.tsx": {
+    "@typescript-eslint/no-restricted-imports": {
+      "count": 1
+    }
+  },
+  "tests/e2e/authenticated/a11y-perf.spec.ts": {
+    "playwright/no-networkidle": {
+      "count": 1
+    },
+    "playwright/no-wait-for-timeout": {
+      "count": 1
+    }
+  },
+  "tests/unit/lib/ai/no-anthropic-sdk.test.ts": {
+    "vitest/no-conditional-tests": {
+      "count": 1
+    }
+  }
+}

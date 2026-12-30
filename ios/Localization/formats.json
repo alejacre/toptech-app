@@ -1,0 +1,61 @@
+{
+  "_doc": "Web strings with placeholders: the Swift interpolation order and type of each ICU argument.",
+  "jobSearch.home.greeting": [["name", "@"]],
+  "dashboard.journey.progress": [
+    ["completed", "lld"],
+    ["total", "lld"]
+  ],
+  "shell.plan.remaining": [["count", "lld"]],
+  "shell.plan.remainingMinutes": [["count", "lld"]],
+  "auth.verifyEmail.resendIn": [["seconds", "lld"]],
+  "auth.verifyEmail.subtitle": [["email", "@"]],
+  "jobSearch.nextAction.interviewPrep.title": [["company", "@"]],
+  "jobSearch.nextAction.followUp.title": [["company", "@"]],
+  "jobSearch.nextAction.followUp.body": [["days", "lld"]],
+  "jobSearch.nextAction.tailorCv.title": [["company", "@"]],
+  "jobSearch.nextAction.tailorCv.body": [["role", "@"]],
+  "jobSearch.nextAction.tailorCv.bodyScore": [
+    ["score", "lld"],
+    ["role", "@"]
+  ],
+  "jobSearch.nextAction.coverLetter.title": [["company", "@"]],
+  "jobSearch.nextAction.coverLetter.body": [["role", "@"]],
+  "jobSearch.nextAction.markApplied.title": [["company", "@"]],
+  "app.home.interviewPrep.when": [["days", "lld"]],
+  "app.home.interviewPrep.practice": [["role", "@"]],
+  "dashboard.milestones.dueDate": [["date", "@"]],
+  "dashboard.milestones.overdue": [["date", "@"]],
+  "app.interview.contextOfferNoCv": [["company", "@"]],
+  "tools.mockInterview.setup.quotaRemaining": [["minutes", "lld"]],
+  "tools.mockInterview.setup.quotaCap": [["minutes", "lld"]],
+  "tools.mockInterview.setup.lengthOption": [["minutes", "lld"]],
+  "tools.mockInterview.setup.contextCvAndOffer": [
+    ["date", "@"],
+    ["company", "@"]
+  ],
+  "tools.mockInterview.setup.contextCvOnly": [["date", "@"]],
+  "tools.mockInterview.pending.titleNoCompany": [["role", "@"]],
+  "tools.mockInterview.call.interviewerAt": [["company", "@"]],
+  "tools.mockInterview.call.clock": [
+    ["elapsed", "@"],
+    ["planned", "@"]
+  ],
+  "tools.mockInterview.call.timeLeft": [["minutes", "lld"]],
+  "tools.mockInterview.call.coachHistory": [["count", "lld"]],
+  "tools.mockInterview.voiceReport.durationMinutes": [["minutes", "lld"]],
+  "tools.mockInterview.voiceReport.durationSeconds": [["seconds", "lld"]],
+  "tools.mockInterview.voiceReport.scoreSr": [["score", "lld"]],
+  "app.applications.roleAtCompany": [
+    ["role", "@"],
+    ["company", "@"]
+  ],
+  "app.applications.interviewDate": [["date", "@"]],
+  "app.interview.cvOption": [
+    ["title", "@"],
+    ["date", "@"]
+  ],
+  "app.interview.pendingTitle": [
+    ["role", "@"],
+    ["company", "@"]
+  ]
+}

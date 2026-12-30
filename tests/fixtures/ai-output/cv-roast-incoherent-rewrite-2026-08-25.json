@@ -1,0 +1,21 @@
+{
+  "feature": "cvRoast",
+  "name": "cv roast: rewrite degenerates into token salad (2026-08-25 acceptance)",
+  "referenceDate": "2026-08-25",
+  "expect": "violations",
+  "expectedViolations": ["incoherent-text"],
+  "output": {
+    "sixSecondVerdict": "El objetivo declarado es incompatible con la oferta a la que aspira.",
+    "sections": [
+      {
+        "name": "Resumen/Objetivo",
+        "score": 20,
+        "verdict": "El objetivo choca frontalmente con el puesto indefinido y presencial.",
+        "rewrite": "Hay que dejar claro con qué experiencia real se cuenta.arraicesice de forma total el objetivo declarado.no vale currante ni el más generoso.arado (freelance, remoto, sin gestión) contradice directamente el puesto.para nadie.no encaja.frase que lee.able si nadie corrige.,"
+      }
+    ],
+    "hardTruths": ["El objetivo declarado es incompatible con una oferta indefinida y presencial."],
+    "quickWins": [],
+    "recruiterPerspective": "El recruiter descarta el CV en cuanto ve un objetivo incompatible con la oferta."
+  }
+}

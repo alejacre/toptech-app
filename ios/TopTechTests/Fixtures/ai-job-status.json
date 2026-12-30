@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "result": {
+    "overallScore": 64.0,
+    "hardTruths": ["…"]
+  },
+  "modelUsed": "claude-sonnet",
+  "type": "cvRoast",
+  "resultId": "k57roast1",
+  "createdAt": 1760000000000.0,
+  "completedAt": 1760000060000.0
+}

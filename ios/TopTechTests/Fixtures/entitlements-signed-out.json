@@ -1,0 +1,29 @@
+{
+  "canUsePremium": false,
+  "featureLimit": 1.0,
+  "isAuthenticated": false,
+  "modelTier": "haiku",
+  "perFeatureLimits": {
+    "coverLetter": 0.0,
+    "cvRoast": 1.0,
+    "jobFit": 2.0,
+    "linkedin": 0.0,
+    "mockInterview": 5.0,
+    "resumeBuilder": 3.0,
+    "salary": 1.0,
+    "selfMapping": 1.0
+  },
+  "planCode": "free",
+  "remainingByFeature": {
+    "coverLetter": 0.0,
+    "cvRoast": 1.0,
+    "jobFit": 2.0,
+    "linkedin": 0.0,
+    "mockInterview": 5.0,
+    "resumeBuilder": 3.0,
+    "salary": 1.0,
+    "selfMapping": 1.0
+  },
+  "status": "none",
+  "usageWindow": "lifetime"
+}

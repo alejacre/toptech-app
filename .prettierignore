@@ -1,0 +1,9 @@
+.next
+node_modules
+coverage
+playwright-report
+convex/_generated
+public/*.mjs
+bun.lock
+.tmp
+.playwright-mcp

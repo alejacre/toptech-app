@@ -1,0 +1,179 @@
+<!doctype html>
+<!-- Synthetic LinkedIn sections for the screenshots-mode vision path. Invented
+     person and employers; the avatar is an abstract shape, never a face. -->
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, 'Segoe UI', Roboto, sans-serif;
+        background: #f4f2ee;
+        color: #000;
+      }
+      .shot {
+        width: 1000px;
+        padding: 0 0 24px;
+      }
+      .card {
+        background: #fff;
+        border: 1px solid #e0dfdc;
+        border-radius: 8px;
+        margin: 16px;
+        overflow: hidden;
+      }
+      .banner {
+        height: 132px;
+        background: linear-gradient(120deg, #0a66c2 0%, #1e8fd5 55%, #7fc4e8 100%);
+      }
+      .avatar {
+        width: 132px;
+        height: 132px;
+        border-radius: 50%;
+        background: #d9d9d9;
+        border: 4px solid #fff;
+        margin: -66px 0 0 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .avatar span {
+        width: 56px;
+        height: 56px;
+        border-radius: 12px;
+        background: #9a9a9a;
+      }
+      .pad {
+        padding: 8px 24px 20px;
+      }
+      h1 {
+        font-size: 26px;
+        margin: 12px 0 2px;
+      }
+      .head {
+        font-size: 15px;
+        color: #000;
+        margin: 0 0 4px;
+      }
+      .loc {
+        font-size: 13px;
+        color: #666;
+        margin: 0;
+      }
+      h2 {
+        font-size: 19px;
+        margin: 20px 24px 0;
+      }
+      .item {
+        display: flex;
+        gap: 14px;
+        padding: 14px 24px;
+        border-top: 1px solid #ebebeb;
+      }
+      .logo {
+        width: 46px;
+        height: 46px;
+        border-radius: 6px;
+        background: #cfd8dc;
+        flex: none;
+      }
+      .t {
+        font-size: 15px;
+        font-weight: 600;
+        margin: 0;
+      }
+      .s {
+        font-size: 13px;
+        color: #333;
+        margin: 2px 0 0;
+      }
+      .d {
+        font-size: 12px;
+        color: #767676;
+        margin: 2px 0 0;
+      }
+      .pill {
+        display: inline-block;
+        border: 1px solid #c7c7c7;
+        border-radius: 14px;
+        padding: 5px 12px;
+        font-size: 13px;
+        margin: 0 6px 8px 0;
+      }
+      p.about {
+        font-size: 14px;
+        line-height: 1.5;
+        margin: 8px 24px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shot" id="shot-header">
+      <div class="card">
+        <div class="banner"></div>
+        <div class="avatar"><span></span></div>
+        <div class="pad">
+          <h1>Laura Iglesias Ferrer</h1>
+          <p class="head">Analista de Datos | Fintech | Python · SQL · dbt</p>
+          <p class="loc">Valencia, Comunidad Valenciana, España · 412 contactos</p>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Acerca de</h2>
+        <p class="about">
+          Analista de datos centrada en pipelines de pago. Me gusta convertir tablas desordenadas en informes que
+          alguien usa el lunes por la mañana.
+        </p>
+        <div style="height: 16px"></div>
+      </div>
+    </div>
+
+    <div class="shot" id="shot-experience">
+      <div class="card">
+        <h2>Experiencia</h2>
+        <div class="item">
+          <div class="logo"></div>
+          <div>
+            <p class="t">Analista de Datos</p>
+            <p class="s">Empresa S.L. · Jornada parcial</p>
+            <p class="d">mar 2023 - actualidad · Valencia (híbrido)</p>
+            <p class="s">Reporting semanal migrado a dbt junto al equipo de producto.</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="logo"></div>
+          <div>
+            <p class="t">Becaria de Analítica</p>
+            <p class="s">Globex Iberia · Prácticas</p>
+            <p class="d">sep 2022 - feb 2023 · Valencia</p>
+            <p class="s">Limpieza de datos de encuestas y cuadros de mando en Looker Studio.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shot" id="shot-skills">
+      <div class="card">
+        <h2>Aptitudes</h2>
+        <div style="padding: 14px 24px 20px">
+          <span class="pill">Python</span><span class="pill">SQL</span><span class="pill">dbt</span>
+          <span class="pill">Airflow</span><span class="pill">Looker Studio</span><span class="pill">Git</span>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Educación</h2>
+        <div class="item">
+          <div class="logo"></div>
+          <div>
+            <p class="t">Universitat de València</p>
+            <p class="s">Grado en Estadística</p>
+            <p class="d">2018 - 2022</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

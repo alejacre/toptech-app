@@ -1,0 +1,9 @@
+#include "Shared.xcconfig"
+
+// Production. The Convex deployment name is an example.
+TOPTECH_CONVEX_URL = https:/$()/happy-animal-123.convex.cloud
+TOPTECH_WEB_BASE_URL = https:/$()/www.toptech.es
+TOPTECH_LINKEDIN_AUTH = YES
+// App Review (4.8) expects it whenever Google or LinkedIn sign-in is shown.
+TOPTECH_APPLE_SIGN_IN = YES
+TOPTECH_ENVIRONMENT = production

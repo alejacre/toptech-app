@@ -1,0 +1,20 @@
+{
+  "feature": "cvRoast",
+  "name": "cv roast: incoherent sixSecondVerdict has no sanitization path and must keep failing the gate (2026-08-26 audit, deliberate retry-only asymmetry)",
+  "referenceDate": "2026-08-26",
+  "expect": "violations",
+  "expectedViolations": ["incoherent-text"],
+  "output": {
+    "sixSecondVerdict": "Un perfil con potencial.pero difícil de leer.,",
+    "sections": [
+      {
+        "name": "Resumen",
+        "score": 40,
+        "verdict": "Describe tareas en vez de logros."
+      }
+    ],
+    "hardTruths": ["El CV no cuantifica ningún logro."],
+    "quickWins": [],
+    "recruiterPerspective": "El recruiter necesita ver resultados medibles."
+  }
+}

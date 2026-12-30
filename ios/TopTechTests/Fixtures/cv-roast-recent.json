@@ -1,0 +1,15 @@
+[
+  {
+    "id": "k57roast1",
+    "brutalityLevel": "brutal",
+    "verdict": "Tiene base, pero no vende",
+    "title": "CV Frontend 2026",
+    "createdAt": 1760000000000.0
+  },
+  {
+    "id": "k57roast2",
+    "brutalityLevel": "gentle",
+    "verdict": "Muy completo",
+    "createdAt": 1759000000000.0
+  }
+]

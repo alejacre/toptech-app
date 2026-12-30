@@ -1,0 +1,20 @@
+{
+  "feature": "resumeBuilder",
+  "name": "resume builder: one in-progress certification in the source must not back an invented upgrade of a different pending certification (2026-08-26 audit)",
+  "referenceDate": "2026-08-26",
+  "allowedPlaceholders": [],
+  "sourceText": "CERTIFICACIONES\nAWS SysOps Administrator (certificación en curso)\nAzure Administrator (certificación pendiente)",
+  "expect": "violations",
+  "expectedViolations": ["certification-status-upgrade"],
+  "output": {
+    "sections": [
+      {
+        "sectionName": "Certificaciones",
+        "originalText": "Azure Administrator",
+        "improvedText": "AWS SysOps Administrator (en curso)\nEn curso: Azure Administrator",
+        "tips": ["La sección debe contener solo información respaldada y sin datos pendientes."]
+      }
+    ],
+    "atsKeywords": ["azure"]
+  }
+}

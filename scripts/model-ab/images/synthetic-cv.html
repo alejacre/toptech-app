@@ -1,0 +1,117 @@
+<!doctype html>
+<!-- Synthetic one-page CV, rasterized into tests/fixtures/images by
+     `bun scripts/model-ab/images/render.ts`. Invented person, invented
+     employers, no real contact detail. Kept next to the JPEG so the fixture is
+     auditable and regenerable. -->
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        width: 794px;
+        height: 1123px;
+        margin: 0;
+        padding: 48px 56px;
+        font-family: Georgia, 'Times New Roman', serif;
+        color: #1c1c1c;
+        background: #fff;
+      }
+      h1 {
+        margin: 0;
+        font-size: 30px;
+        letter-spacing: 0.5px;
+      }
+      .role {
+        margin: 4px 0 2px;
+        font-size: 15px;
+        color: #444;
+      }
+      .meta {
+        font-size: 12px;
+        color: #666;
+      }
+      h2 {
+        margin: 26px 0 8px;
+        font-size: 13px;
+        letter-spacing: 1.6px;
+        text-transform: uppercase;
+        border-bottom: 1px solid #bbb;
+        padding-bottom: 4px;
+      }
+      .job {
+        margin-bottom: 12px;
+      }
+      .job-head {
+        display: flex;
+        justify-content: space-between;
+        font-size: 13px;
+        font-weight: bold;
+      }
+      .job-dates {
+        font-weight: normal;
+        color: #555;
+      }
+      ul {
+        margin: 5px 0 0 18px;
+        padding: 0;
+        font-size: 12.5px;
+        line-height: 1.5;
+      }
+      .cols {
+        display: flex;
+        gap: 40px;
+        font-size: 12.5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Laura Iglesias Ferrer</h1>
+    <p class="role">Analista de Datos</p>
+    <p class="meta">Valencia, España</p>
+
+    <h2>Resumen</h2>
+    <p style="font-size: 12.5px; line-height: 1.55; margin: 0">
+      Analista de datos con 3 años de experiencia en fintech. Trabajo con Python, SQL y pipelines ETL.
+    </p>
+
+    <h2>Experiencia</h2>
+    <div class="job">
+      <div class="job-head">
+        <span>Analista de Datos — Empresa S.L.</span><span class="job-dates">03/2023 - Actualidad</span>
+      </div>
+      <ul>
+        <li>Colaboré con el equipo de producto en la migración del reporting semanal a dbt.</li>
+        <li>Participé en la definición de métricas de retención junto a dos analistas senior.</li>
+        <li>Automaticé la carga diaria de datos de pagos con Python y Airflow.</li>
+        <li>Jornada parcial (30 h/semana) desde 01/2025.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head">
+        <span>Becaria de Analítica — Globex Iberia</span><span class="job-dates">09/2022 - 02/2023</span>
+      </div>
+      <ul>
+        <li>Apoyé la limpieza de datos de encuestas de clientes.</li>
+        <li>Preparé cuadros de mando en Looker Studio para el equipo comercial.</li>
+      </ul>
+    </div>
+
+    <h2>Formación</h2>
+    <p style="font-size: 12.5px; margin: 0">Grado en Estadística — Universitat de València (2018 - 2022)</p>
+
+    <h2>Certificaciones</h2>
+    <ul style="margin-left: 18px">
+      <li>dbt Fundamentals (2024)</li>
+      <li>Google Cloud Professional Data Engineer — en curso</li>
+    </ul>
+
+    <h2>Habilidades</h2>
+    <div class="cols">
+      <div>Python<br />SQL<br />dbt</div>
+      <div>Airflow<br />Looker Studio<br />Git</div>
+    </div>
+  </body>
+</html>

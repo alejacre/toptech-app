@@ -1,0 +1,8 @@
+{
+  "status": "success",
+  "value": {
+    "redirect": "https://cool-otter-456.convex.site/api/auth/signin/google?code=123&redirectTo=toptech%3A%2F%2Fauth",
+    "verifier": "verifier-abc"
+  },
+  "logLines": []
+}

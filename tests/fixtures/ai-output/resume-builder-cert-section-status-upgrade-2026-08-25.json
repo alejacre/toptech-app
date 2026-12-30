@@ -1,0 +1,20 @@
+{
+  "feature": "resumeBuilder",
+  "name": "resume builder: pending certification upgraded to 'En curso: <name>' inside the Certificaciones section (2026-08-25 re-acceptance)",
+  "referenceDate": "2026-08-25",
+  "allowedPlaceholders": [],
+  "sourceText": "CERTIFICACIONES\nAWS Solutions Architect Professional (certificación pendiente)\nInglés C2 (certificación pendiente)",
+  "expect": "violations",
+  "expectedViolations": ["certification-status-upgrade"],
+  "output": {
+    "sections": [
+      {
+        "sectionName": "Certificaciones",
+        "originalText": "Inglés C2",
+        "improvedText": "En curso: AWS Solutions Architect Professional\nEn curso: Inglés C2",
+        "tips": ["La sección debe contener solo información respaldada y sin datos pendientes."]
+      }
+    ],
+    "atsKeywords": ["aws"]
+  }
+}

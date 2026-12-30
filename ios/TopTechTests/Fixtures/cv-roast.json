@@ -1,0 +1,55 @@
+{
+  "_id": "k57roast1",
+  "_creationTime": 1760000000000.1,
+  "userId": "k17abc123users",
+  "cvFileId": "kg2storage1",
+  "cvContent": "Ana García — Frontend Engineer…",
+  "brutalityLevel": "brutal",
+  "targetRole": "Frontend Engineer",
+  "analysis": {
+    "atsScore": {
+      "score": 72.0,
+      "keywordsFound": ["React", "Next.js"],
+      "keywordsMissing": ["TypeScript"],
+      "formatIssues": ["Dos columnas"]
+    },
+    "overallScore": 64.0,
+    "percentile": "needs_improvement",
+    "sixSecondVerdict": "Tiene base, pero no vende",
+    "sections": [
+      {
+        "name": "Experiencia",
+        "score": 58.0,
+        "verdict": "Tareas sin cifras",
+        "rewrite": "Reduje el LCP de 4,1 s a 1,8 s"
+      }
+    ],
+    "hardTruths": ["Describes tareas, no impacto"],
+    "quickWins": [
+      {
+        "title": "Cuantifica",
+        "action": "Añade cifras",
+        "before": "Mejoré el rendimiento",
+        "after": "Reduje el LCP un 56 %",
+        "impact": "high"
+      },
+      {
+        "action": "Quita la foto",
+        "after": "Sin foto",
+        "impact": "medium"
+      }
+    ],
+    "recruiterPerspective": "Buen stack, mal contado.",
+    "methodologyScores": {
+      "atsCompatibility": 72.0,
+      "firstImpression": 55.0,
+      "contentAchievements": 48.0,
+      "professionalism": 80.0
+    }
+  },
+  "title": "CV Frontend 2026",
+  "model": "claude-sonnet",
+  "aiJobId": "kd7job1",
+  "createdAt": 1760000000000.0,
+  "email": "ana@example.com"
+}
