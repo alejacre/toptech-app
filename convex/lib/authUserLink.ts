@@ -14,11 +14,6 @@ import { countKey } from './tables';
 
 type DbCtx = Pick<MutationCtx, 'db'>;
 
-/** Closed, a taken address answers like a new one, so the error says nothing about who has an account. */
-function emailTakenCode(): string {
-  return isAppClosed() ? AUTH_ERROR_CODES.signupsClosed : AUTH_ERROR_CODES.emailAlreadyInUse;
-}
-
 export interface NewAccountProfile {
   email?: string;
   name?: string;
@@ -100,7 +95,7 @@ export async function linkOrCreateUserForNewAccount(ctx: DbCtx, profile: NewAcco
           .withIndex('userIdAndProvider', (q) => q.eq('userId', existing._id))
           .first();
         if (linkedAccount) {
-          throw new ConvexError(emailTakenCode());
+          throw new ConvexError(AUTH_ERROR_CODES.emailAlreadyInUse);
         }
         // Legacy claim: keep the row's own data; write nothing from the
         // unverified profile except the canonical keys.
@@ -121,7 +116,7 @@ export async function linkOrCreateUserForNewAccount(ctx: DbCtx, profile: NewAcco
       // providers, so verifying one proves nothing about the
       // account's own address.
       if (!hasExactEmail(existing, rawEmail)) {
-        throw new ConvexError(emailTakenCode());
+        throw new ConvexError(AUTH_ERROR_CODES.emailAlreadyInUse);
       }
       const updates: Record<string, unknown> = { ...profileFillUpdates(existing, { ...profile }) };
       if (existing.email !== email) {
@@ -152,7 +147,7 @@ export async function linkOrCreateUserForNewAccount(ctx: DbCtx, profile: NewAcco
       .withIndex('normalizedEmail', (q) => q.eq('normalizedEmail', normalized))
       .first();
     if (canonicalMatch) {
-      throw new ConvexError(emailTakenCode());
+      throw new ConvexError(AUTH_ERROR_CODES.emailAlreadyInUse);
     }
   }
 

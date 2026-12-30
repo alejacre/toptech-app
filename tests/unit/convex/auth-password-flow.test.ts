@@ -64,6 +64,22 @@ async function signedUp(t: TestConvex) {
   expect(await outcomeOf(password(t, { code: lastCode(), flow: 'email-verification' }))).toBe(SIGNED_IN);
 }
 
+describe('email and password while the tools are closed', () => {
+  it('answers a taken address like a new one, and existing accounts still sign in and reset', async () => {
+    const t = makeConvexTest();
+    await signedUp(t);
+    vi.stubEnv('NEXT_PUBLIC_APP_CLOSED', 'true');
+    const signUp = { password: 'not-anas-password', flow: 'signUp' };
+    expect(await outcomeOf(password(t, signUp))).toBe('SIGNUPS_CLOSED');
+    expect(await outcomeOf(password(t, { ...signUp, email: 'new@example.com' }))).toBe('SIGNUPS_CLOSED');
+    // An alias of a taken inbox is refused by the link rules, not by the closed check.
+    expect(await outcomeOf(password(t, { ...signUp, email: 'ana+x@example.com' }))).toBe('SIGNUPS_CLOSED');
+
+    expect(await outcomeOf(password(t, { password: PASSWORD, flow: 'signIn' }))).toBe(SIGNED_IN);
+    expect(await outcomeOf(password(t, { flow: 'reset' }))).toBe('no session');
+  });
+});
+
 describe('email and password', () => {
   it('signs up with the emailed code, and signs in afterwards', async () => {
     const t = makeConvexTest();

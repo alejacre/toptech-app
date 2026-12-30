@@ -205,22 +205,4 @@ describe('createOrUpdateAuthUser while the tools are closed', () => {
     );
     expect(signedIn).toBe(existingUserId);
   });
-
-  it('gives a taken address the same error as a new one', async () => {
-    vi.stubEnv('NEXT_PUBLIC_APP_CLOSED', 'true');
-    const t = makeConvexTest();
-    await t.run(async (ctx) => {
-      const userId = await ctx.db.insert('users', {
-        email: 'has@example.com',
-        normalizedEmail: 'has@example.com',
-        createdAt: 1,
-      });
-      await ctx.db.insert('authAccounts', { userId, provider: 'password', providerAccountId: 'has@example.com' });
-    });
-    for (const email of ['has@example.com', 'new@example.com']) {
-      await expect(t.run((ctx) => linkOrCreateUserForNewAccount(ctx, { email, emailVerified: false }))).rejects.toThrow(
-        'SIGNUPS_CLOSED',
-      );
-    }
-  });
 });

@@ -1,3 +1,4 @@
+import { isAppClosed } from '../../src/lib/app-closed/flag';
 import { AUTH_ERROR_CODES } from './authErrors';
 import { ConvexError } from 'convex/values';
 import type { ConvexCredentialsConfig } from '@convex-dev/auth/server';
@@ -20,8 +21,10 @@ type Authorize = ConvexCredentialsConfig['authorize'];
 
 /**
  * Wraps a Password provider so its `signIn` flow throws INVALID_CREDENTIALS
- * for those failures. Other errors and the other flows pass through. Convex Auth reads the provider's `options`
- * over its top-level fields, so both get the wrapper.
+ * for those failures. While the tools are closed, every failed `signUp` throws
+ * SIGNUPS_CLOSED, so the answer does not tell whether an address has an account.
+ * Other errors and flows pass through. Convex Auth reads the provider's
+ * `options` over its top-level fields, so both get the wrapper.
  */
 export function withInvalidCredentialsCode(provider: ConvexCredentialsConfig): ConvexCredentialsConfig {
   const options = (provider as { options?: ConvexCredentialsConfig }).options ?? provider;
@@ -33,6 +36,7 @@ export function withInvalidCredentialsCode(provider: ConvexCredentialsConfig): C
       if (params.flow === 'signIn' && error instanceof Error && CREDENTIAL_FAILURES.has(error.message)) {
         throw new ConvexError(INVALID_CREDENTIALS);
       }
+      if (params.flow === 'signUp' && isAppClosed()) throw new ConvexError(AUTH_ERROR_CODES.signupsClosed);
       throw error;
     }
   };
